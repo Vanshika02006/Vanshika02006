@@ -89,12 +89,10 @@
     <text x="170" y="260" text-anchor="middle" class="t" font-size="12.5" fill="#ffb3d9">Full-Stack · AI/ML · Computer Vision</text>
   </g>
   <g class="t" font-size="13" fill="#f4eeff">
-    <circle cx="40" cy="295.5" r="3" fill="#ffb3d9"/><text x="48" y="300" class="in" style="animation-delay:.2s"><tspan fill="#c8b6ff">College</tspan>  SRM IST, Chennai</text>
-    <circle cx="40" cy="317.5" r="3" fill="#ffb3d9"/><text x="48" y="322" class="in" style="animation-delay:.35s"><tspan fill="#c8b6ff">Degree</tspan>  B.Tech CSE · 2024 – 2028</text>
-    <circle cx="40" cy="339.5" r="3" fill="#ffb3d9"/><text x="48" y="344" class="in" style="animation-delay:.5s"><tspan fill="#c8b6ff">CGPA</tspan>  9.3 / 10</text>
-    <circle cx="40" cy="361.5" r="3" fill="#ffb3d9"/><text x="48" y="366" class="in" style="animation-delay:.65s"><tspan fill="#c8b6ff">Role</tspan>  R&amp;D Head, ACM SIGKDD</text>
-    <circle cx="40" cy="383.5" r="3" fill="#ffb3d9"/><text x="48" y="388" class="in" style="animation-delay:.8s"><tspan fill="#c8b6ff">Speaks</tspan>  English · Hindi · Punjabi</text>
-    <text x="118" y="406" class="in" style="animation-delay:.8s" fill="#cfc4f0">· German (elementary)</text>
+    <circle cx="40" cy="307.5" r="3" fill="#ffb3d9"/><text x="48" y="312" class="in" style="animation-delay:.2s"><tspan fill="#c8b6ff">College</tspan>  SRM IST, Chennai</text>
+    <circle cx="40" cy="337.5" r="3" fill="#ffb3d9"/><text x="48" y="342" class="in" style="animation-delay:.4s"><tspan fill="#c8b6ff">Degree</tspan>  B.Tech CSE · 2024 – 2028</text>
+    <circle cx="40" cy="367.5" r="3" fill="#ffb3d9"/><text x="48" y="372" class="in" style="animation-delay:.6s"><tspan fill="#c8b6ff">Speaks</tspan>  English · Hindi · Punjabi</text>
+    <text x="118" y="391" class="in" style="animation-delay:.6s" fill="#cfc4f0">· German (elementary)</text>
   </g>
 
   <line x1="318" y1="90" x2="318" y2="420" stroke="#c8b6ff" stroke-opacity=".2"/>

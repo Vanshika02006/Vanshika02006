@@ -17,7 +17,7 @@
 
 <h2 align="center"><img src="./assets/headings/about.svg" width="100%" alt="About Me"/></h2>
 
-I'm **Vanshika**, a B.Tech CSE student at **SRM Institute of Science and Technology** (CGPA **9.3/10**) and **R&D Head at ACM SIGKDD, SRMIST**. I build full-stack products with **MERN**, train **computer-vision** models (YOLO, OpenCV), and experiment with **GenAI, RAG and local LLMs**.
+I'm **Vanshika**, a B.Tech CSE student at **SRM Institute of Science and Technology** and **R&D Head at ACM SIGKDD, SRMIST**. I build full-stack products with **MERN**, train **computer-vision** models (YOLO, OpenCV), and experiment with **GenAI, RAG and local LLMs**.
 
 ```yaml
 name:       Vanshika Munjal
