@@ -1,22 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#3b1f6b"/><stop offset="100%" stop-color="#07061a"/>
+      <stop offset="0%" stop-color="#4a2263"/><stop offset="100%" stop-color="#140c2c"/>
     </linearGradient>
-    <linearGradient id="gold" x1="0" x2="1"><stop offset="0%" stop-color="#f5c66b"/><stop offset="50%" stop-color="#fff1c1"/><stop offset="100%" stop-color="#e8a8ff"/></linearGradient>
+    <linearGradient id="shine" x1="0" x2="1" spreadMethod="repeat">
+      <stop offset="0%" stop-color="#ffd6a5"/><stop offset="30%" stop-color="#ffd6e8"/><stop offset="45%" stop-color="#e3d6ff"/><stop offset="50%" stop-color="#fff"/><stop offset="55%" stop-color="#e3d6ff"/><stop offset="75%" stop-color="#ffd6e8"/><stop offset="100%" stop-color="#ffd6a5"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <path id="spark" d="M0 -7 C1 -2 2 -1 7 0 C2 1 1 2 0 7 C-1 2 -2 1 -7 0 C-2 -1 -1 -2 0 -7Z"/>
+    <clipPath id="c"><path d="M0 0 L1200 0 L1200 178 Q1200 200 1178 200 L22 200 Q0 200 0 178 Z"/></clipPath>
     <style>
-      .tw { animation: tw 3s ease-in-out infinite; } .tw2 { animation: tw 4s ease-in-out infinite 1s; }
-      @keyframes tw { 0%,100% { opacity: .2 } 50% { opacity: 1 } }
-      .t { font-family: 'Palatino Linotype','Book Antiqua',Palatino,Georgia,serif; }
+      .tw { animation: tw 2.8s ease-in-out infinite; } .tw2 { animation: tw 3.6s ease-in-out infinite 1s; }
+      @keyframes tw { 0%,100% { opacity: .15 } 50% { opacity: 1 } }
+      .w1 { animation: w 12s linear infinite; } .w2 { animation: w 8s linear infinite reverse; }
+      @keyframes w { from { transform: translateX(0) } to { transform: translateX(-1200px) } }
+      .rise { animation: rise linear infinite; }
+      @keyframes rise { 0% { transform: translateY(0); opacity: 0 } 15% { opacity: 1 } 100% { transform: translateY(-170px); opacity: 0 } }
+      .sp { transform-box: fill-box; transform-origin: center; animation: sp 2.8s ease-in-out infinite; }
+      .a { animation-delay: .9s } .b { animation-delay: 1.8s }
+      @keyframes sp { 0%,100% { transform: scale(.3) rotate(0); opacity: .2 } 50% { transform: scale(1) rotate(90deg); opacity: 1 } }
+      .serif { font-family: 'Playfair Display','Palatino Linotype','Book Antiqua',Palatino,Georgia,serif; }
+      .sans { font-family: 'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif; }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
     </style>
   </defs>
-  <path d="M0 0 L1200 0 L1200 150 Q1200 170 1180 170 L20 170 Q0 170 0 150 Z" fill="url(#sky)"/>
-  <path d="M0 0 C200 34 400 6 600 28 C800 50 1000 12 1200 30 L1200 0 Z" fill="#0d0b1e" opacity=".35"/>
-  <g fill="#fff">
-    <circle class="tw" cx="90" cy="70" r="1.4"/><circle class="tw2" cx="210" cy="120" r="1.2"/>
-    <circle class="tw" cx="330" cy="60" r="1.6"/><circle class="tw2" cx="880" cy="70" r="1.4"/>
-    <circle class="tw" cx="990" cy="125" r="1.2"/><circle class="tw2" cx="1110" cy="80" r="1.6"/>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="200" fill="url(#sky)"/>
+    <g class="w1" opacity=".5"><path d="M0 22 C150 0 300 44 450 22 S750 0 900 22 S1050 44 1200 22 C1350 0 1500 44 1650 22 S1950 0 2100 22 S2250 44 2400 22 L2400 0 L0 0 Z" fill="#ffb3d9"/></g>
+    <g class="w2" opacity=".6"><path d="M0 12 C100 0 200 26 300 12 S500 0 600 12 S800 26 900 12 S1100 0 1200 12 C1300 0 1400 26 1500 12 S1700 0 1800 12 S2000 26 2100 12 S2300 0 2400 12 L2400 0 L0 0 Z" fill="#c8b6ff"/></g>
+    <g fill="#fff">
+      <circle class="tw" cx="90" cy="80" r="1.4"/><circle class="tw2" cx="210" cy="150" r="1.2"/>
+      <circle class="tw" cx="330" cy="70" r="1.6"/><circle class="tw2" cx="880" cy="80" r="1.4"/>
+      <circle class="tw" cx="990" cy="160" r="1.2"/><circle class="tw2" cx="1110" cy="90" r="1.6"/>
+    </g>
+    <circle class="rise" style="animation-duration:6s" cx="150" cy="200" r="1.8" fill="#ffd6e8"/>
+    <circle class="rise" style="animation-duration:8s;animation-delay:-3s" cx="420" cy="200" r="1.4" fill="#a0e7ff"/>
+    <circle class="rise" style="animation-duration:7s;animation-delay:-5s" cx="760" cy="200" r="1.6" fill="#fff1c1"/>
+    <circle class="rise" style="animation-duration:9s;animation-delay:-2s" cx="1050" cy="200" r="1.5" fill="#c8b6ff"/>
+    <g transform="translate(300 115)"><use href="#spark" class="sp" fill="#ffb3d9"/></g>
+    <g transform="translate(900 115)"><use href="#spark" class="sp a" fill="#a0e7ff"/></g>
+    <g transform="translate(1150 40)"><use href="#spark" class="sp b" fill="#fff1c1"/></g>
+    <text x="600" y="115" text-anchor="middle" class="serif" font-size="34" font-weight="700" fill="url(#shine)">Thanks for stopping by</text>
+    <text x="600" y="148" text-anchor="middle" class="sans" font-size="14" letter-spacing="4" fill="#e3d6ff">LET'S BUILD SOMETHING LOVELY TOGETHER</text>
   </g>
-  <text x="600" y="92" text-anchor="middle" class="t" font-size="24" font-style="italic" fill="url(#gold)">“Any sufficiently advanced technology is indistinguishable from magic.”</text>
-  <text x="600" y="124" text-anchor="middle" class="t" font-size="14" letter-spacing="3" fill="#b79cff">— ARTHUR C. CLARKE ✦ THANKS FOR VISITING THE TOWER ✦</text>
 </svg>

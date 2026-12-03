@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="70" viewBox="0 0 900 70">
+  <defs>
+    <linearGradient id="shine" x1="0" x2="1" spreadMethod="repeat">
+      <stop offset="0%" stop-color="#8957e5"/><stop offset="25%" stop-color="#d6409f"/><stop offset="45%" stop-color="#a371f7"/><stop offset="50%" stop-color="#e8a6ff"/><stop offset="55%" stop-color="#a371f7"/><stop offset="75%" stop-color="#3a9fd0"/><stop offset="100%" stop-color="#8957e5"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="3.6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0%" stop-color="#ffb3d9" stop-opacity="0"/><stop offset="50%" stop-color="#c8b6ff"/><stop offset="100%" stop-color="#a0e7ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="dot"><stop offset="0%" stop-color="#fff"/><stop offset="100%" stop-color="#ffb3d9" stop-opacity="0"/></radialGradient>
+    <path id="spark" d="M0 -8 C1 -2 2 -1 8 0 C2 1 1 2 0 8 C-1 2 -2 1 -8 0 C-2 -1 -1 -2 0 -8Z"/>
+    <style>
+      .t { font-family: 'Playfair Display','Palatino Linotype','Book Antiqua',Palatino,Georgia,serif; font-weight: 700; }
+      .sp { transform-box: fill-box; transform-origin: center; animation: sp 2.6s ease-in-out infinite; }
+      .a { animation-delay: .65s } .b { animation-delay: 1.3s } .c { animation-delay: 1.95s }
+      @keyframes sp { 0%,100% { transform: scale(.25) rotate(0); opacity: .2 } 50% { transform: scale(1) rotate(90deg); opacity: 1 } }
+      .in { animation: in 1s ease backwards; }
+      @keyframes in { from { opacity: 0; letter-spacing: 8px } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+    </style>
+  </defs>
+  <text x="450" y="40" text-anchor="middle" class="t in" font-size="30" fill="url(#shine)">About Me</text>
+  <g transform="translate(353 30)"><use href="#spark" class="sp" fill="#ffb3d9"/></g>
+  <g transform="translate(333 18)"><use href="#spark" class="sp b" fill="#a0e7ff" transform="scale(.6)"/></g>
+  <g transform="translate(547 30)"><use href="#spark" class="sp a" fill="#c8b6ff"/></g>
+  <g transform="translate(567 44)"><use href="#spark" class="sp c" fill="#ffd6a5" transform="scale(.6)"/></g>
+  <rect x="250" y="56" width="400" height="1.5" fill="url(#line)"/>
+  <circle cx="250" cy="56.75" r="5" fill="url(#dot)">
+    <animate attributeName="cx" values="270;630;270" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+  </circle>
+</svg>

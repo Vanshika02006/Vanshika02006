@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#160d30"/><stop offset="60%" stop-color="#2b1650"/><stop offset="100%" stop-color="#4a2263"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffb3d9"/><stop offset="50%" stop-color="#c8b6ff"/><stop offset="100%" stop-color="#a0e7ff"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" x2="1" spreadMethod="repeat">
+      <stop offset="0%" stop-color="#ffd6a5"/><stop offset="30%" stop-color="#ffd6e8"/><stop offset="45%" stop-color="#e3d6ff"/><stop offset="50%" stop-color="#fff"/><stop offset="55%" stop-color="#e3d6ff"/><stop offset="75%" stop-color="#ffd6e8"/><stop offset="100%" stop-color="#ffd6a5"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="3.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="barA" x1="0" x2="1"><stop offset="0%" stop-color="#9b7bff"/><stop offset="100%" stop-color="#ffb3d9"/></linearGradient>
+    <linearGradient id="barB" x1="0" x2="1"><stop offset="0%" stop-color="#5ccbe8"/><stop offset="100%" stop-color="#c8b6ff"/></linearGradient>
+    <linearGradient id="barC" x1="0" x2="1"><stop offset="0%" stop-color="#ffb37a"/><stop offset="100%" stop-color="#ffd6a5"/></linearGradient>
+    <linearGradient id="barD" x1="0" x2="1"><stop offset="0%" stop-color="#ff7fbf"/><stop offset="100%" stop-color="#ffd6e8"/></linearGradient>
+    <linearGradient id="glint" x1="0" x2="1">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0"/><stop offset="50%" stop-color="#fff" stop-opacity=".75"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0.36" cy="0.32" r="0.75">
+      <stop offset="0%" stop-color="#fff"/><stop offset="30%" stop-color="#ffd6e8"/><stop offset="65%" stop-color="#b89cff"/><stop offset="100%" stop-color="#4b2a8a"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffb3d9" stop-opacity=".55"/><stop offset="100%" stop-color="#ffb3d9" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="spark" d="M0 -7 C1 -2 2 -1 7 0 C2 1 1 2 0 7 C-1 2 -2 1 -7 0 C-2 -1 -1 -2 0 -7Z"/>
+    <clipPath id="frame"><rect x="4" y="4" width="992" height="452" rx="22"/></clipPath>
+
+    <style>
+      .h { font-family: 'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif; font-weight: 700; letter-spacing: 2.5px; }
+      .t { font-family: 'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif; }
+      .serif { font-family: 'Playfair Display','Palatino Linotype','Book Antiqua',Palatino,Georgia,serif; }
+      .bar { transform-box: fill-box; transform-origin: left center; animation: grow 1.6s cubic-bezier(.2,.8,.2,1) backwards; }
+      .b2 { animation-delay: .25s } .b3 { animation-delay: .5s } .b4 { animation-delay: .75s }
+      @keyframes grow { from { transform: scaleX(0) } }
+      .glint { animation: glint 3s ease-in-out infinite; }
+      .g2 { animation-delay: .6s } .g3 { animation-delay: 1.2s } .g4 { animation-delay: 1.8s }
+      @keyframes glint { 0% { transform: translateX(-60px) } 60%,100% { transform: translateX(300px) } }
+      .bob { animation: bob 4s ease-in-out infinite; }
+      .o1 { animation-delay: 0s } .o2 { animation-delay: .7s } .o3 { animation-delay: 1.4s } .o4 { animation-delay: 2.1s } .o5 { animation-delay: 2.8s } .o6 { animation-delay: 3.5s }
+      @keyframes bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-5px) } }
+      .sweep { animation: sweep 4.5s ease-in-out infinite; }
+      @keyframes sweep { 0% { transform: translateX(-120px) skewX(-20deg) } 50%,100% { transform: translateX(380px) skewX(-20deg) } }
+      .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 3.2s ease-in-out infinite; }
+      @keyframes pulse { 0%,100% { transform: scale(1); opacity: .6 } 50% { transform: scale(1.12); opacity: 1 } }
+      .spin { transform-origin: 170px 150px; animation: spin 7s linear infinite; }
+      .spin.r { animation-duration: 11s; animation-direction: reverse }
+      @keyframes spin { to { transform: rotate(360deg) } }
+      .sp { transform-box: fill-box; transform-origin: center; animation: sp 2.8s ease-in-out infinite; }
+      .sp.a { animation-delay: .7s } .sp.b { animation-delay: 1.4s } .sp.c { animation-delay: 2.1s }
+      @keyframes sp { 0%,100% { transform: scale(.2) rotate(0); opacity: 0 } 50% { transform: scale(1) rotate(90deg); opacity: 1 } }
+      .in { animation: in .9s ease backwards; }
+      @keyframes in { from { opacity: 0; transform: translateY(10px) } }
+      .num { animation: num 2.4s ease-in-out infinite; }
+      @keyframes num { 0%,100% { opacity: 1 } 50% { opacity: .75 } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect x="4" y="4" width="992" height="452" fill="url(#bg)"/>
+    <!-- background glitter -->
+    <g fill="#fff">
+      <g transform="translate(40 420)"><use href="#spark" class="sp" fill="#ffd6e8"/></g>
+      <g transform="translate(960 40)"><use href="#spark" class="sp a" fill="#c8b6ff"/></g>
+      <g transform="translate(640 430)"><use href="#spark" class="sp b" fill="#a0e7ff"/></g>
+      <g transform="translate(300 40)"><use href="#spark" class="sp c" fill="#fff1c1"/></g>
+    </g>
+  </g>
+  <rect x="4" y="4" width="992" height="452" rx="22" fill="none" stroke="url(#edge)" stroke-width="2.5"/>
+
+  <text x="500" y="50" text-anchor="middle" class="serif" font-size="26" font-weight="700" fill="url(#shine)">At a Glance</text>
+
+  <!-- ============ LEFT: profile ============ -->
+  <circle cx="170" cy="150" r="72" fill="url(#halo)" class="pulse"/>
+  <g class="spin"><circle cx="170" cy="150" r="60" fill="none" stroke="#ffd6e8" stroke-opacity=".5" stroke-dasharray="2 8"/>
+    <circle cx="230" cy="150" r="4" fill="#fff1c1" filter="url(#glow)"/></g>
+  <g class="spin r"><circle cx="170" cy="82" r="3" fill="#a0e7ff" filter="url(#glow)"/></g>
+  <circle cx="170" cy="150" r="46" fill="url(#orb)"/>
+  <ellipse cx="155" cy="131" rx="14" ry="8" fill="#fff" opacity=".5"/>
+  <text x="170" y="161" text-anchor="middle" class="serif" font-size="30" font-weight="700" fill="#fff">VM</text>
+
+  <g class="in">
+    <text x="170" y="240" text-anchor="middle" class="h" font-size="16" fill="#fff">VANSHIKA MUNJAL</text>
+    <text x="170" y="260" text-anchor="middle" class="t" font-size="12.5" fill="#ffb3d9">Full-Stack · AI/ML · Computer Vision</text>
+  </g>
+  <g class="t" font-size="13" fill="#f4eeff">
+    <circle cx="40" cy="295.5" r="3" fill="#ffb3d9"/><text x="48" y="300" class="in" style="animation-delay:.2s"><tspan fill="#c8b6ff">College</tspan>  SRM IST, Chennai</text>
+    <circle cx="40" cy="317.5" r="3" fill="#ffb3d9"/><text x="48" y="322" class="in" style="animation-delay:.35s"><tspan fill="#c8b6ff">Degree</tspan>  B.Tech CSE · 2024 – 2028</text>
+    <circle cx="40" cy="339.5" r="3" fill="#ffb3d9"/><text x="48" y="344" class="in" style="animation-delay:.5s"><tspan fill="#c8b6ff">CGPA</tspan>  9.3 / 10</text>
+    <circle cx="40" cy="361.5" r="3" fill="#ffb3d9"/><text x="48" y="366" class="in" style="animation-delay:.65s"><tspan fill="#c8b6ff">Role</tspan>  R&amp;D Head, ACM SIGKDD</text>
+    <circle cx="40" cy="383.5" r="3" fill="#ffb3d9"/><text x="48" y="388" class="in" style="animation-delay:.8s"><tspan fill="#c8b6ff">Speaks</tspan>  English · Hindi · Punjabi</text>
+    <text x="118" y="406" class="in" style="animation-delay:.8s" fill="#cfc4f0">· German (elementary)</text>
+  </g>
+
+  <line x1="318" y1="90" x2="318" y2="420" stroke="#c8b6ff" stroke-opacity=".2"/>
+
+  <!-- ============ MIDDLE: skill areas ============ -->
+  <text x="340" y="104" class="h" font-size="13" fill="#ffd6e8">SKILL AREAS</text>
+  <text x="340" y="122" class="t" font-size="11.5" fill="#a99dd6">number of tools &amp; techniques in each</text>
+
+  <g class="t" font-size="14" fill="#f4eeff">
+    <text x="340" y="160">AI / ML</text>
+    <text x="620" y="160" text-anchor="end" font-size="13" font-weight="700" fill="#ffb3d9">15</text>
+    <rect x="340" y="168" width="280" height="12" rx="6" fill="#fff" fill-opacity=".07"/>
+    <svg x="340" y="168" width="280" height="12"><rect width="280" height="12" rx="6" fill="url(#barA)" class="bar"/>
+      <rect width="50" height="12" fill="url(#glint)" class="glint"/></svg>
+
+    <text x="340" y="215">Cloud, Databases &amp; Tools</text>
+    <text x="620" y="215" text-anchor="end" font-size="13" font-weight="700" fill="#a0e7ff">11</text>
+    <rect x="340" y="223" width="280" height="12" rx="6" fill="#fff" fill-opacity=".07"/>
+    <svg x="340" y="223" width="205" height="12"><rect width="205" height="12" rx="6" fill="url(#barB)" class="bar b2"/>
+      <rect width="50" height="12" fill="url(#glint)" class="glint g2"/></svg>
+
+    <text x="340" y="270">Web Development</text>
+    <text x="620" y="270" text-anchor="end" font-size="13" font-weight="700" fill="#ffd6a5">9</text>
+    <rect x="340" y="278" width="280" height="12" rx="6" fill="#fff" fill-opacity=".07"/>
+    <svg x="340" y="278" width="168" height="12"><rect width="168" height="12" rx="6" fill="url(#barC)" class="bar b3"/>
+      <rect width="50" height="12" fill="url(#glint)" class="glint g3"/></svg>
+
+    <text x="340" y="325">Programming Languages</text>
+    <text x="620" y="325" text-anchor="end" font-size="13" font-weight="700" fill="#ffd6e8">7</text>
+    <rect x="340" y="333" width="280" height="12" rx="6" fill="#fff" fill-opacity=".07"/>
+    <svg x="340" y="333" width="131" height="12"><rect width="131" height="12" rx="6" fill="url(#barD)" class="bar b4"/>
+      <rect width="50" height="12" fill="url(#glint)" class="glint g4"/></svg>
+  </g>
+
+  <svg x="340" y="370" width="280" height="44">
+    <rect width="280" height="44" rx="12" fill="#fff" fill-opacity=".05" stroke="#ffb3d9" stroke-opacity=".35"/>
+    <rect width="60" height="44" fill="url(#glint)" opacity=".35" class="sweep"/>
+    <text x="140" y="21" text-anchor="middle" class="h" font-size="15" fill="url(#shine)">42 SKILLS</text>
+    <text x="140" y="36" text-anchor="middle" class="t" font-size="11" fill="#a99dd6">across 4 areas</text>
+  </svg>
+
+  <line x1="642" y1="90" x2="642" y2="420" stroke="#c8b6ff" stroke-opacity=".2"/>
+
+  <!-- ============ RIGHT: highlights ============ -->
+  <text x="664" y="104" class="h" font-size="13" fill="#ffd6e8">HIGHLIGHTS</text>
+
+  <g class="bob o1"><svg x="664" y="120" width="144" height="88">
+    <rect x=".5" y=".5" width="143" height="87" rx="14" fill="#9b7bff" fill-opacity=".16" stroke="#c8b6ff" stroke-opacity=".5"/>
+    <rect width="40" height="88" fill="url(#glint)" opacity=".3" class="sweep"/>
+    <text x="72" y="40" text-anchor="middle" class="h num" font-size="23" fill="#e3d6ff">25,000+</text>
+    <text x="72" y="61" text-anchor="middle" class="t" font-size="11" fill="#f4eeff">users on a platform</text>
+    <text x="72" y="76" text-anchor="middle" class="t" font-size="11" fill="#f4eeff">I built at SRMIST</text></svg></g>
+
+  <g class="bob o2"><svg x="820" y="120" width="144" height="88">
+    <rect x=".5" y=".5" width="143" height="87" rx="14" fill="#5ccbe8" fill-opacity=".13" stroke="#a0e7ff" stroke-opacity=".5"/>
+    <rect width="40" height="88" fill="url(#glint)" opacity=".3" class="sweep" style="animation-delay:.6s"/>
+    <text x="72" y="40" text-anchor="middle" class="h num" font-size="23" fill="#a0e7ff">80%</text>
+    <text x="72" y="61" text-anchor="middle" class="t" font-size="11" fill="#f4eeff">better workflow</text>
+    <text x="72" y="76" text-anchor="middle" class="t" font-size="11" fill="#f4eeff">efficiency</text></svg></g>
+
+  <g class="bob o3"><svg x="664" y="218" width="144" height="88">
+    <rect x=".5" y=".5" width="143" height="87" rx="14" fill="#ffb37a" fill-opacity=".13" stroke="#ffd6a5" stroke-opacity=".5"/>
+    <rect width="40" height="88" fill="url(#glint)" opacity=".3" class="sweep" style="animation-delay:1.2s"/>
+    <text x="72" y="40" text-anchor="middle" class="h num" font-size="23" fill="#ffd6a5">50%</text>
+    <text x="72" y="61" text-anchor="middle" class="t" font-size="11" fill="#f4eeff">lift in visibility</text>
+    <text x="72" y="76" text-anchor="middle" class="t" font-size="11" fill="#f4eeff">at Keyracer</text></svg></g>
+
+  <g class="bob o4"><svg x="820" y="218" width="144" height="88">
+    <rect x=".5" y=".5" width="143" height="87" rx="14" fill="#ff7fbf" fill-opacity=".13" stroke="#ffb3d9" stroke-opacity=".5"/>
+    <rect width="40" height="88" fill="url(#glint)" opacity=".3" class="sweep" style="animation-delay:1.8s"/>
+    <text x="72" y="40" text-anchor="middle" class="h num" font-size="23" fill="#ffb3d9">100+</text>
+    <text x="72" y="61" text-anchor="middle" class="t" font-size="11" fill="#f4eeff">HisabJi downloads</text>
+    <text x="72" y="76" text-anchor="middle" class="t" font-size="11" fill="#f4eeff">on Google Play</text></svg></g>
+
+  <g class="bob o5"><svg x="664" y="316" width="144" height="88">
+    <rect x=".5" y=".5" width="143" height="87" rx="14" fill="#9b7bff" fill-opacity=".16" stroke="#c8b6ff" stroke-opacity=".5"/>
+    <rect width="40" height="88" fill="url(#glint)" opacity=".3" class="sweep" style="animation-delay:2.4s"/>
+    <text x="72" y="40" text-anchor="middle" class="h num" font-size="23" fill="#e3d6ff">5+</text>
+    <text x="72" y="61" text-anchor="middle" class="t" font-size="11" fill="#f4eeff">workshops, bootcamps</text>
+    <text x="72" y="76" text-anchor="middle" class="t" font-size="11" fill="#f4eeff">&amp; hackathons run</text></svg></g>
+
+  <g class="bob o6"><svg x="820" y="316" width="144" height="88">
+    <rect x=".5" y=".5" width="143" height="87" rx="14" fill="#5ccbe8" fill-opacity=".13" stroke="#a0e7ff" stroke-opacity=".5"/>
+    <rect width="40" height="88" fill="url(#glint)" opacity=".3" class="sweep" style="animation-delay:3s"/>
+    <text x="72" y="40" text-anchor="middle" class="h num" font-size="23" fill="#a0e7ff">2</text>
+    <text x="72" y="61" text-anchor="middle" class="t" font-size="11" fill="#f4eeff">internships</text>
+    <text x="72" y="76" text-anchor="middle" class="t" font-size="11" fill="#f4eeff">completed</text></svg></g>
+</svg>
