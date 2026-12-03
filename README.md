@@ -25,13 +25,13 @@ focus:      Full-Stack Development · AI/ML · Computer Vision · GenAI & RAG
 studying:   B.Tech CSE @ SRM IST, Chennai (2024 – 2028)
 working_on: - AgniShakti: agentic fire-safety system with YOLOv8, becoming a SaaS
             - on-device LLM chatbots with tunable personalities
-shipped:    6 projects · 3 live (HisabJi, TraceMe, Study Time Tracker)
+shipped:    10 projects · 6 live (CliDemy, JollyRx, Compliora, TraceMe, Time Planner, HisabJi)
 open_to:    collaborations in full-stack, AI/ML and computer vision
 languages:  English · Hindi · Punjabi · German (elementary)
 ```
 
 <div align="center">
-  <img src="./assets/glance.svg" width="100%" alt="At a glance: 42 skills across AI/ML, cloud & tools, web and languages; 6 projects built, 100+ HisabJi downloads, 3 live apps, TraceMe searches 12 platforms, YOLO fire, smoke and object detection, an on-device chatbot with no external APIs"/>
+  <img src="./assets/glance.svg" width="100%" alt="At a glance: 42 skills across AI/ML, cloud & tools, web and languages; 10 projects built, 100+ HisabJi downloads, 6 live apps, TraceMe searches 12 platforms, YOLO fire, smoke and object detection, an on-device chatbot with no external APIs"/>
 </div>
 
 <h2 align="center"><img src="./assets/headings/stack.svg" width="100%" alt="Tech Stack"/></h2>
@@ -70,29 +70,73 @@ languages:  English · Hindi · Punjabi · German (elementary)
 <h2 align="center"><img src="./assets/headings/projects.svg" width="100%" alt="Featured Projects"/></h2>
 
 <div align="center">
-  <img src="./assets/project-board.svg" width="100%" alt="Project board: AgniShakti in progress; TraceMe, HisabJi and Study Time Tracker live; Emotionally Intelligent Chatbot built Feb 2026; Smart Blind Stick built Oct 2025"/>
+  <img src="./assets/project-board.svg" width="100%" alt="Project board, newest first: CliDemy, JollyRx Plant Vault, Compliora, TraceMe and Time Planner live; Deutsch Algorithm in progress; Emotionally Intelligent Chatbot built; AgniShakti in progress; Smart Blind Stick built; HisabJi live"/>
 </div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🔥 AgniShakti
-<sub><i>Fire Safety System · YOLOv8 · Python · Next.js</i></sub>
+### 🌍 CliDemy
+<sub><i>Climate academy for kids · HTML · CSS · JavaScript · Three.js · Dec 2026</i></sub>
 
-Watches live CCTV feeds for fire and smoke. Its **YOLOv8** models detect both with high accuracy and few false alarms, and an agentic pipeline handles detection and response. It has a documented API (Postman collection), a Next.js front end, and is being turned into a SaaS product with industry partners.
+A playful multi-page redesign of a climate academy for children aged 3–8 and their parents. It has a 3D low-poly Earth you can spin, a scroll-driven flight between floating islands, quizzes, memory and waste-sorting games, an explorer passport with badges, and a parents' progress dashboard. Progress is saved on the device.
 
-[![Repo](https://img.shields.io/badge/View_repo-1a1033?style=flat-square&logo=github&logoColor=ffb3d9)](https://github.com/Vanshika02006/Agnisakti)
+[![Live](https://img.shields.io/badge/Live_demo-1a1033?style=flat-square&logo=googlechrome&logoColor=b8f2d0)](https://vanshika02006.github.io/clidemy/) [![Repo](https://img.shields.io/badge/View_repo-1a1033?style=flat-square&logo=github&logoColor=ffb3d9)](https://github.com/Vanshika02006/clidemy)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌿 JollyRx Plant Vault
+<sub><i>B2B prototype · Zoho Creator · Zoho Commerce · Dec 2026</i></sub>
+
+A B2B pharma storefront prototype. Sensitive plant details stay inside an internal Zoho Creator app, and only whitelisted fields sync to a public Zoho Commerce storefront through its REST API. A validation "leak guard" blocks private names from going public, and buyers request quotes instead of seeing prices. All data is fictional.
+
+[![Live](https://img.shields.io/badge/Live_demo-1a1033?style=flat-square&logo=googlechrome&logoColor=b8f2d0)](https://demo-60098864948.zohoecommerce.in/collections/nodes) [![Repo](https://img.shields.io/badge/View_repo-1a1033?style=flat-square&logo=github&logoColor=ffb3d9)](https://github.com/Vanshika02006/JollyRx-Plant-Vault)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ Compliora
+<sub><i>Compliance website · HTML · CSS · JavaScript · Three.js · Dec 2026</i></sub>
+
+A six-page website for a compliance service for research analysts, built from a Figma design. It adds Three.js scenes (a node-network globe and 2,600 particles that morph as you scroll), page transitions without reloads, a pricing toggle, a searchable FAQ, and a validated contact form.
+
+[![Live](https://img.shields.io/badge/Live_demo-1a1033?style=flat-square&logo=googlechrome&logoColor=b8f2d0)](https://compliora.netlify.app) [![Repo](https://img.shields.io/badge/View_repo-1a1033?style=flat-square&logo=github&logoColor=ffb3d9)](https://github.com/Vanshika02006/Compliora)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🕵️‍♀️ TraceMe
-<sub><i>Digital Footprint Investigator · Node.js · Three.js · NLP</i></sub>
+<sub><i>Digital Footprint Investigator · JavaScript · NLP · Three.js · Nov 2026</i></sub>
 
-An OSINT tool. From a public username or URL it finds accounts across **12 platforms** (GitHub, GitLab, Hacker News, Codeforces, Mastodon, Bluesky, npm…). It matches identities with Jaro-Winkler and TF-IDF, gives a **0–100 exposure score**, guesses timezones from activity, and draws a 3D identity graph on a Three.js globe.
+From a public username or URL it finds accounts across **12 platforms** (GitHub, GitLab, Hacker News, Codeforces, Mastodon, Bluesky, npm…). It matches identities with Jaro-Winkler and TF-IDF, gives a **0–100 exposure score**, guesses timezones from activity, and draws a 3D identity graph on a Three.js globe. Everything runs in the browser.
 
-[![Live](https://img.shields.io/badge/Live_demo-1a1033?style=flat-square&logo=githubpages&logoColor=a0e7ff)](https://vanshika02006.github.io/traceme)
+[![Live](https://img.shields.io/badge/Live_demo-1a1033?style=flat-square&logo=googlechrome&logoColor=b8f2d0)](https://vanshika02006.github.io/traceme/) [![Repo](https://img.shields.io/badge/View_repo-1a1033?style=flat-square&logo=github&logoColor=ffb3d9)](https://github.com/Vanshika02006/traceme)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⏳ Time Planner
+<sub><i>Study & time tracker · JavaScript · Three.js · Nov 2026</i></sub>
+
+A time-management app that runs entirely in the browser. Tap glass bubbles to time activities, organise categories with to-do lists, plan the day on a timeline, get reminders, and compare scheduled vs. logged time in daily, weekly and monthly statistics. It has light and dark glass themes over a Three.js background.
+
+[![Live](https://img.shields.io/badge/Live_demo-1a1033?style=flat-square&logo=googlechrome&logoColor=b8f2d0)](https://vanshika02006.github.io/timeplanner/) [![Repo](https://img.shields.io/badge/View_repo-1a1033?style=flat-square&logo=github&logoColor=ffb3d9)](https://github.com/Vanshika02006/timeplanner)
+
+</td>
+<td width="50%" valign="top">
+
+### ⚛️ Deutsch Algorithm
+<sub><i>Quantum computing · Mar 2026</i></sub>
+
+A project on Deutsch's algorithm, the first quantum algorithm to beat any classical one, using a single query to decide whether a function is constant or balanced.
+
+[![Repo](https://img.shields.io/badge/View_repo-1a1033?style=flat-square&logo=github&logoColor=ffb3d9)](https://github.com/Vanshika02006/deutsch-algorithm-project)
 
 </td>
 </tr>
@@ -107,32 +151,32 @@ A chatbot that runs entirely on your device: no external APIs, and no data leave
 </td>
 <td width="50%" valign="top">
 
-### 📒 HisabJi
-<sub><i>Digital Ledger App · Android · Live on Google Play</i></sub>
+### 🔥 AgniShakti
+<sub><i>Fire Safety System · YOLOv8 · Python · Next.js · Oct 2025</i></sub>
 
-A ledger for shopkeepers that tracks customer credit, payments, balances and history. It has **100+ downloads**, and its Play Store listing declares that **no data is collected or shared**.
+Watches live CCTV feeds for fire and smoke. Its **YOLOv8** models detect both with high accuracy and few false alarms, and an agentic pipeline handles detection and response. It has a documented API (Postman collection), a Next.js front end, and is being turned into a SaaS product with industry partners.
 
-[![Play](https://img.shields.io/badge/Google_Play-1a1033?style=flat-square&logo=googleplay&logoColor=c8b6ff)](https://play.google.com/store/search?q=HisabJi&c=apps)
+[![Repo](https://img.shields.io/badge/View_repo-1a1033?style=flat-square&logo=github&logoColor=ffb3d9)](https://github.com/Vanshika02006/Agnisakti)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ⏳ Study Time Tracker
-<sub><i>Analytics Dashboard · JavaScript · Three.js</i></sub>
-
-A productivity tracker with daily, weekly, monthly and all-time analytics shown as interactive line, bar and pie charts. Backend APIs add up your study time and turn it into habit insights.
-
-[![Live](https://img.shields.io/badge/Live_demo-1a1033?style=flat-square&logo=githubpages&logoColor=ffd6a5)](https://vanshika02006.github.io/timeplanner)
-
-</td>
-<td width="50%" valign="top">
-
 ### 🦯 Smart Blind Stick
 <sub><i>Software + IoT · YOLOv11 · Text-to-Speech · Oct 2025</i></sub>
 
 An assistive stick for visually impaired users. **YOLOv11** detects objects in real time on IoT hardware and announces them aloud with text-to-speech to help with navigation.
+
+</td>
+<td width="50%" valign="top">
+
+### 📒 HisabJi
+<sub><i>Digital Ledger App · Android · Live on Google Play</i></sub>
+
+A ledger for shopkeepers that tracks customer credit, payments, balances and history. It has **100+ downloads**, and its Play Store listing declares that **no data is collected or shared**.
+
+[![Play](https://img.shields.io/badge/Google_Play-1a1033?style=flat-square&logo=googleplay&logoColor=c8b6ff)](https://play.google.com/store/search?q=HisabJi&c=apps)
 
 </td>
 </tr>
