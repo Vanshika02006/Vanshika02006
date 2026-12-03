@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b1f6b"/><stop offset="100%" stop-color="#07061a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2="1"><stop offset="0%" stop-color="#f5c66b"/><stop offset="50%" stop-color="#fff1c1"/><stop offset="100%" stop-color="#e8a8ff"/></linearGradient>
+    <style>
+      .tw { animation: tw 3s ease-in-out infinite; } .tw2 { animation: tw 4s ease-in-out infinite 1s; }
+      @keyframes tw { 0%,100% { opacity: .2 } 50% { opacity: 1 } }
+      .t { font-family: 'Palatino Linotype','Book Antiqua',Palatino,Georgia,serif; }
+    </style>
+  </defs>
+  <path d="M0 0 L1200 0 L1200 150 Q1200 170 1180 170 L20 170 Q0 170 0 150 Z" fill="url(#sky)"/>
+  <path d="M0 0 C200 34 400 6 600 28 C800 50 1000 12 1200 30 L1200 0 Z" fill="#0d0b1e" opacity=".35"/>
+  <g fill="#fff">
+    <circle class="tw" cx="90" cy="70" r="1.4"/><circle class="tw2" cx="210" cy="120" r="1.2"/>
+    <circle class="tw" cx="330" cy="60" r="1.6"/><circle class="tw2" cx="880" cy="70" r="1.4"/>
+    <circle class="tw" cx="990" cy="125" r="1.2"/><circle class="tw2" cx="1110" cy="80" r="1.6"/>
+  </g>
+  <text x="600" y="92" text-anchor="middle" class="t" font-size="24" font-style="italic" fill="url(#gold)">“Any sufficiently advanced technology is indistinguishable from magic.”</text>
+  <text x="600" y="124" text-anchor="middle" class="t" font-size="14" letter-spacing="3" fill="#b79cff">— ARTHUR C. CLARKE ✦ THANKS FOR VISITING THE TOWER ✦</text>
+</svg>

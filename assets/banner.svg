@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#07061a"/>
+      <stop offset="55%" stop-color="#1c1245"/>
+      <stop offset="100%" stop-color="#3b1f6b"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fff4c9" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fff4c9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aurora" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#b79cff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#b79cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f5c66b"/>
+      <stop offset="50%" stop-color="#fff1c1"/>
+      <stop offset="100%" stop-color="#e8a8ff"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <mask id="crescent">
+      <rect width="1200" height="360" fill="#fff"/>
+      <circle cx="1052" cy="72" r="38" fill="#000"/>
+    </mask>
+    <style>
+      .tw { animation: tw 3s ease-in-out infinite; }
+      .tw2 { animation: tw 4.2s ease-in-out infinite 1.1s; }
+      .tw3 { animation: tw 2.4s ease-in-out infinite 0.6s; }
+      @keyframes tw { 0%,100% { opacity: .25 } 50% { opacity: 1 } }
+      .rise { animation: rise 7s linear infinite; }
+      .rise.d1 { animation-delay: -1.5s } .rise.d2 { animation-delay: -3s }
+      .rise.d3 { animation-delay: -4.5s } .rise.d4 { animation-delay: -6s }
+      @keyframes rise { 0% { transform: translateY(0); opacity: 0 } 15% { opacity: 1 } 100% { transform: translateY(-260px); opacity: 0 } }
+      .float { animation: float 6s ease-in-out infinite; }
+      @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+      .shoot { animation: shoot 9s ease-in infinite 2s; opacity: 0 }
+      @keyframes shoot { 0% { transform: translate(0,0); opacity: 0 } 2% { opacity: 1 } 10% { transform: translate(-320px,140px); opacity: 0 } 100% { opacity: 0 } }
+      .title { font-family: 'Cinzel Decorative','Cinzel','Palatino Linotype','Book Antiqua',Palatino,Georgia,serif; }
+      .sub { font-family: 'Palatino Linotype','Book Antiqua',Palatino,Georgia,serif; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" rx="18" fill="url(#sky)"/>
+  <ellipse cx="300" cy="120" rx="360" ry="110" fill="url(#aurora)"/>
+  <ellipse cx="900" cy="230" rx="300" ry="90" fill="url(#aurora)"/>
+
+  <!-- stars -->
+  <g fill="#fff">
+    <circle class="tw"  cx="60"  cy="40"  r="1.6"/><circle class="tw2" cx="140" cy="90" r="1.2"/>
+    <circle class="tw3" cx="230" cy="30"  r="1.8"/><circle class="tw"  cx="330" cy="70" r="1.1"/>
+    <circle class="tw2" cx="420" cy="25"  r="1.5"/><circle class="tw3" cx="510" cy="60" r="1.2"/>
+    <circle class="tw"  cx="610" cy="35"  r="1.9"/><circle class="tw2" cx="700" cy="85" r="1.1"/>
+    <circle class="tw3" cx="780" cy="30"  r="1.4"/><circle class="tw"  cx="870" cy="60" r="1.2"/>
+    <circle class="tw2" cx="950" cy="120" r="1.6"/><circle class="tw3" cx="1130" cy="40" r="1.4"/>
+    <circle class="tw"  cx="1160" cy="140" r="1.1"/><circle class="tw2" cx="40" cy="150" r="1.3"/>
+    <circle class="tw3" cx="190" cy="170" r="1"/><circle class="tw" cx="560" cy="120" r="1"/>
+    <circle class="tw2" cx="740" cy="140" r="1.2"/><circle class="tw3" cx="1000" cy="180" r="1"/>
+  </g>
+  <!-- four-point sparkle stars -->
+  <g fill="#f5c66b">
+    <path class="tw"  d="M110 60 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z"/>
+    <path class="tw3" d="M820 110 l2.5 7 7 2.5 -7 2.5 -2.5 7 -2.5 -7 -7 -2.5 7 -2.5z"/>
+    <path class="tw2" d="M470 95 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z"/>
+  </g>
+
+  <!-- shooting star -->
+  <g class="shoot"><line x1="900" y1="20" x2="960" y2="-6" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".9"/></g>
+
+  <!-- crescent moon -->
+  <circle cx="1070" cy="82" r="80" fill="url(#moonGlow)"/>
+  <circle cx="1070" cy="82" r="42" fill="#fff1c1" mask="url(#crescent)"/>
+
+  <!-- distant hills -->
+  <path d="M0 300 C150 250 260 280 380 262 C520 240 620 290 760 268 C900 246 1040 280 1200 258 L1200 360 L0 360 Z" fill="#241650"/>
+
+  <!-- castle silhouette (right) -->
+  <g fill="#120b2e">
+    <rect x="930" y="210" width="34" height="100"/><polygon points="926,210 947,160 968,210"/>
+    <rect x="964" y="235" width="80" height="75"/>
+    <rect x="1044" y="190" width="40" height="120"/><polygon points="1040,190 1064,130 1088,190"/>
+    <rect x="1084" y="240" width="60" height="70"/>
+    <rect x="1144" y="215" width="28" height="95"/><polygon points="1140,215 1158,175 1176,215"/>
+    <rect x="964" y="228" width="10" height="8"/><rect x="984" y="228" width="10" height="8"/><rect x="1004" y="228" width="10" height="8"/><rect x="1024" y="228" width="10" height="8"/>
+  </g>
+  <g fill="#f5c66b">
+    <rect class="tw2" x="942" y="232" width="8" height="12" rx="4"/>
+    <rect class="tw"  x="1058" y="210" width="10" height="16" rx="5"/>
+    <rect class="tw3" x="1108" y="262" width="8" height="12" rx="4"/>
+    <rect class="tw2" x="1000" y="262" width="8" height="12" rx="4"/>
+  </g>
+
+  <!-- wizard tower (left) -->
+  <g fill="#120b2e">
+    <rect x="70" y="200" width="44" height="120"/>
+    <polygon points="60,200 92,118 124,200"/>
+    <rect x="114" y="250" width="70" height="70"/>
+  </g>
+  <rect class="tw" x="86" y="228" width="12" height="18" rx="6" fill="#b79cff"/>
+  <circle class="tw3" cx="92" cy="114" r="4" fill="#f5c66b" filter="url(#glow)"/>
+
+  <!-- foreground -->
+  <path d="M0 320 C200 300 400 330 600 314 C800 298 1000 326 1200 308 L1200 360 L0 360 Z" fill="#0b0720"/>
+
+  <!-- rising magic motes -->
+  <g fill="#e8a8ff">
+    <circle class="rise"    cx="300" cy="330" r="2.4"/>
+    <circle class="rise d1" cx="420" cy="330" r="1.8" fill="#f5c66b"/>
+    <circle class="rise d2" cx="560" cy="330" r="2.2"/>
+    <circle class="rise d3" cx="680" cy="330" r="1.6" fill="#6ee7f9"/>
+    <circle class="rise d4" cx="820" cy="330" r="2"/>
+    <circle class="rise d2" cx="240" cy="330" r="1.5" fill="#6ee7f9"/>
+    <circle class="rise d4" cx="880" cy="330" r="1.7" fill="#f5c66b"/>
+  </g>
+
+  <!-- title -->
+  <g class="float">
+    <text x="600" y="150" text-anchor="middle" class="sub" font-size="18" letter-spacing="6" fill="#b79cff">✦ HERE BEGINS THE CHRONICLE OF ✦</text>
+    <text x="600" y="215" text-anchor="middle" class="title" font-size="64" font-weight="700" fill="url(#title)" filter="url(#glow)">Vanshika Munjal</text>
+    <text x="600" y="258" text-anchor="middle" class="sub" font-size="21" font-style="italic" fill="#e9e3ff">Full-Stack Sorceress · AI/ML &amp; Computer-Vision Enchanter · GenAI &amp; RAG Alchemist</text>
+  </g>
+</svg>

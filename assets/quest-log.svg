@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#110c2b"/><stop offset="100%" stop-color="#25174f"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c8963e"/><stop offset="50%" stop-color="#fff1c1"/><stop offset="100%" stop-color="#c8963e"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" x2="1">
+      <stop offset="0%" stop-color="#6ee7f9"/><stop offset="50%" stop-color="#b79cff"/><stop offset="100%" stop-color="#f5c66b"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .h { font-family: 'Cinzel','Palatino Linotype','Book Antiqua',Palatino,Georgia,serif; font-weight: 700; }
+      .t { font-family: 'Palatino Linotype','Book Antiqua',Palatino,Georgia,serif; }
+      .path { stroke-dasharray: 1200; stroke-dashoffset: 0; animation: draw 3.5s ease backwards; }
+      @keyframes draw { from { stroke-dashoffset: 1200 } to { stroke-dashoffset: 0 } }
+      .n { animation: pop .6s ease backwards; }
+      .n1{animation-delay:.3s}.n2{animation-delay:.8s}.n3{animation-delay:1.3s}.n4{animation-delay:1.8s}.n5{animation-delay:2.3s}.n6{animation-delay:2.8s}.n7{animation-delay:3.3s}
+      @keyframes pop { from { opacity: 0 } to { opacity: 1 } }
+      .beacon { animation: beacon 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes beacon { 0%,100% { transform: scale(1); opacity: .8 } 50% { transform: scale(1.6); opacity: .1 } }
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="992" height="322" rx="20" fill="url(#bg)" stroke="url(#gold)" stroke-width="2"/>
+  <text x="500" y="44" text-anchor="middle" class="h" font-size="20" letter-spacing="3" fill="url(#gold)">🗺️ THE QUEST LOG</text>
+  <text x="500" y="64" text-anchor="middle" class="t" font-size="12.5" font-style="italic" fill="#9d93c9">a map of the road so far, and the one still unwritten</text>
+
+  <!-- winding trail -->
+  <path d="M60 185 C110 135 170 135 200 185 S300 235 340 185 S440 135 480 185 S580 235 620 185 S720 135 760 185 S860 235 900 185 L950 185"
+        fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="10" stroke-linecap="round"/>
+  <path class="path" d="M60 185 C110 135 170 135 200 185 S300 235 340 185 S440 135 480 185 S580 235 620 185 S720 135 760 185 S860 235 900 185 L950 185"
+        fill="none" stroke="url(#trail)" stroke-width="3" stroke-dasharray="1200" stroke-linecap="round"/>
+
+  <!-- milestones -->
+  <g class="t">
+    <!-- 1 -->
+    <g class="n n1">
+      <circle cx="60" cy="185" r="11" fill="#1a1140" stroke="#6ee7f9" stroke-width="2.5" filter="url(#glow)"/>
+      <text x="60" y="190" text-anchor="middle" font-size="11">📖</text>
+      <text x="60" y="226" text-anchor="middle" class="h" font-size="11" fill="#6ee7f9">2021 – 23</text>
+      <text x="60" y="244" text-anchor="middle" font-size="11.5" fill="#e9e3ff">Modern Delhi</text>
+      <text x="60" y="259" text-anchor="middle" font-size="11.5" fill="#e9e3ff">Public School</text>
+      <text x="60" y="277" text-anchor="middle" font-size="11" font-style="italic" fill="#f5c66b">CBSE 10th</text>
+      <text x="60" y="291" text-anchor="middle" font-size="11" font-style="italic" fill="#f5c66b">Board Topper</text>
+    </g>
+    <!-- 2 -->
+    <g class="n n2">
+      <circle cx="200" cy="185" r="11" fill="#1a1140" stroke="#8fd3fb" stroke-width="2.5" filter="url(#glow)"/>
+      <text x="200" y="190" text-anchor="middle" font-size="11">🏰</text>
+      <text x="200" y="100" text-anchor="middle" class="h" font-size="11" fill="#8fd3fb">2024</text>
+      <text x="200" y="118" text-anchor="middle" font-size="11.5" fill="#e9e3ff">Enters the Academy</text>
+      <text x="200" y="133" text-anchor="middle" font-size="11" font-style="italic" fill="#c9bff0">B.Tech CSE · SRM IST</text>
+    </g>
+    <!-- 3 -->
+    <g class="n n3">
+      <circle cx="340" cy="185" r="11" fill="#1a1140" stroke="#a7b8ff" stroke-width="2.5" filter="url(#glow)"/>
+      <text x="340" y="190" text-anchor="middle" font-size="11">⚔️</text>
+      <text x="340" y="226" text-anchor="middle" class="h" font-size="11" fill="#a7b8ff">JUN 2025</text>
+      <text x="340" y="244" text-anchor="middle" font-size="11.5" fill="#e9e3ff">Full-Stack Intern</text>
+      <text x="340" y="259" text-anchor="middle" font-size="11.5" fill="#e9e3ff">SRMIST</text>
+      <text x="340" y="277" text-anchor="middle" font-size="11" font-style="italic" fill="#f5c66b">25,000+ users served</text>
+    </g>
+    <!-- 4 -->
+    <g class="n n4">
+      <circle cx="480" cy="185" r="11" fill="#1a1140" stroke="#b79cff" stroke-width="2.5" filter="url(#glow)"/>
+      <text x="480" y="190" text-anchor="middle" font-size="11">🛡️</text>
+      <text x="480" y="100" text-anchor="middle" class="h" font-size="11" fill="#b79cff">SEP 2025</text>
+      <text x="480" y="118" text-anchor="middle" font-size="11.5" fill="#e9e3ff">Full-Stack Intern</text>
+      <text x="480" y="133" text-anchor="middle" font-size="11" font-style="italic" fill="#c9bff0">Keyracer · +50% visibility</text>
+    </g>
+    <!-- 5 -->
+    <g class="n n5">
+      <circle cx="620" cy="185" r="11" fill="#1a1140" stroke="#d3a6f0" stroke-width="2.5" filter="url(#glow)"/>
+      <text x="620" y="190" text-anchor="middle" font-size="11">🦯</text>
+      <text x="620" y="226" text-anchor="middle" class="h" font-size="11" fill="#d3a6f0">OCT 2025</text>
+      <text x="620" y="244" text-anchor="middle" font-size="11.5" fill="#e9e3ff">Smart Blind Stick</text>
+      <text x="620" y="259" text-anchor="middle" font-size="11" font-style="italic" fill="#c9bff0">YOLOv11 + speech, on IoT</text>
+    </g>
+    <!-- 6 -->
+    <g class="n n6">
+      <circle cx="760" cy="185" r="11" fill="#1a1140" stroke="#eab49a" stroke-width="2.5" filter="url(#glow)"/>
+      <text x="760" y="190" text-anchor="middle" font-size="11">🧠</text>
+      <text x="760" y="100" text-anchor="middle" class="h" font-size="11" fill="#eab49a">FEB 2026</text>
+      <text x="760" y="118" text-anchor="middle" font-size="11.5" fill="#e9e3ff">Emotionally Intelligent</text>
+      <text x="760" y="133" text-anchor="middle" font-size="11" font-style="italic" fill="#c9bff0">chatbot · local LLMs</text>
+    </g>
+    <!-- 7 -->
+    <g class="n n7">
+      <circle cx="900" cy="185" r="16" fill="#f5c66b" class="beacon"/>
+      <circle cx="900" cy="185" r="11" fill="#1a1140" stroke="#f5c66b" stroke-width="2.5" filter="url(#glow)"/>
+      <text x="900" y="190" text-anchor="middle" font-size="11">✨</text>
+      <text x="900" y="226" text-anchor="middle" class="h" font-size="11" fill="#f5c66b">NOW</text>
+      <text x="900" y="244" text-anchor="middle" font-size="11.5" fill="#e9e3ff">R&amp;D Head</text>
+      <text x="900" y="259" text-anchor="middle" font-size="11.5" fill="#e9e3ff">ACM SIGKDD</text>
+      <text x="900" y="277" text-anchor="middle" font-size="11" font-style="italic" fill="#f5c66b">next quest awaits…</text>
+    </g>
+  </g>
+</svg>

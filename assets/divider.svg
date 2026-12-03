@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="36" viewBox="0 0 900 36">
+  <defs>
+    <linearGradient id="l" x1="0" x2="1"><stop offset="0%" stop-color="#b79cff" stop-opacity="0"/><stop offset="100%" stop-color="#f5c66b"/></linearGradient>
+    <linearGradient id="r" x1="0" x2="1"><stop offset="0%" stop-color="#f5c66b"/><stop offset="100%" stop-color="#b79cff" stop-opacity="0"/></linearGradient>
+    <style>
+      .s { animation: s 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes s { 0%,100% { transform: rotate(0) scale(1); opacity: .8 } 50% { transform: rotate(45deg) scale(1.15); opacity: 1 } }
+      .d { animation: d 3s ease-in-out infinite; } .d2 { animation-delay: 1.5s }
+      @keyframes d { 0%,100% { opacity: .3 } 50% { opacity: 1 } }
+    </style>
+  </defs>
+  <line x1="40" y1="18" x2="410" y2="18" stroke="url(#l)" stroke-width="1.5"/>
+  <line x1="490" y1="18" x2="860" y2="18" stroke="url(#r)" stroke-width="1.5"/>
+  <circle class="d"    cx="400" cy="18" r="2.5" fill="#e8a8ff"/>
+  <circle class="d d2" cx="500" cy="18" r="2.5" fill="#e8a8ff"/>
+  <circle class="d d2" cx="420" cy="18" r="1.8" fill="#6ee7f9"/>
+  <circle class="d"    cx="480" cy="18" r="1.8" fill="#6ee7f9"/>
+  <path class="s" d="M450 3 L455 13 L465 18 L455 23 L450 33 L445 23 L435 18 L445 13 Z" fill="#f5c66b"/>
+</svg>
