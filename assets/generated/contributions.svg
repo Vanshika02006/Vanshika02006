@@ -45,7 +45,7 @@
   <g clip-path="url(#frame)"><rect x="3" y="3" width="994" height="324" fill="url(#bg)"/></g>
   <rect x="3" y="3" width="994" height="324" rx="20" fill="none" stroke="url(#edge)" stroke-width="2.5"/>
   <text x="500.0" y="44" text-anchor="middle" class="serif" font-size="26" fill="url(#shine)">Contribution Garden</text>
-  <text x="500.0" y="66" text-anchor="middle" class="t" font-size="13" fill="#cfc4f0"><tspan fill="#ffb3d9" font-weight="700">19</tspan> contributions in the last year</text>
+  <text x="500.0" y="66" text-anchor="middle" class="t" font-size="13" fill="#cfc4f0"><tspan fill="#ffb3d9" font-weight="700">20</tspan> contributions in the last year</text>
   <text x="38.0" y="98" class="t" font-size="10.5" fill="#a99dd6">Nov</text>
   <text x="90.5" y="98" class="t" font-size="10.5" fill="#a99dd6">Dec</text>
   <text x="143.0" y="98" class="t" font-size="10.5" fill="#a99dd6">Jan</text>
@@ -187,7 +187,7 @@
   <rect class="c" style="animation-delay:0.415s" x="300.5" y="143.0" width="14" height="14" rx="3.5" fill="#2a1f4a"><title>0 on 2026-03-17</title></rect>
   <rect class="c" style="animation-delay:0.435s" x="300.5" y="160.5" width="14" height="14" rx="3.5" fill="#2a1f4a"><title>0 on 2026-03-18</title></rect>
   <rect class="c" style="animation-delay:0.455s" x="300.5" y="178.0" width="14" height="14" rx="3.5" fill="#2a1f4a"><title>0 on 2026-03-19</title></rect>
-  <rect class="c" style="animation-delay:0.475s" x="300.5" y="195.5" width="14" height="14" rx="3.5" fill="#5b3f8c"><title>2 on 2026-03-20</title></rect>
+  <rect class="c" style="animation-delay:0.475s" x="300.5" y="195.5" width="14" height="14" rx="3.5" fill="#8f6bd1"><title>2 on 2026-03-20</title></rect>
   <rect class="hot" style="animation-delay:0.0s" x="299.0" y="194.0" width="17" height="17" rx="4.5" fill="none" stroke="#fff" stroke-width="1.5" filter="url(#glow)"/>
   <rect class="c" style="animation-delay:0.495s" x="300.5" y="213.0" width="14" height="14" rx="3.5" fill="#2a1f4a"><title>0 on 2026-03-21</title></rect>
   <rect class="wave" style="animation-delay:0.90s" x="300.5" y="108" width="14" height="119.0" rx="3.5" fill="#fff" opacity="0"/>
@@ -469,10 +469,10 @@
   <rect class="c" style="animation-delay:1.310s" x="913.0" y="160.5" width="14" height="14" rx="3.5" fill="#2a1f4a"><title>0 on 2026-11-18</title></rect>
   <rect class="c" style="animation-delay:1.330s" x="913.0" y="178.0" width="14" height="14" rx="3.5" fill="#2a1f4a"><title>0 on 2026-11-19</title></rect>
   <rect class="c" style="animation-delay:1.350s" x="913.0" y="195.5" width="14" height="14" rx="3.5" fill="#2a1f4a"><title>0 on 2026-11-20</title></rect>
-  <rect class="c" style="animation-delay:1.370s" x="913.0" y="213.0" width="14" height="14" rx="3.5" fill="#5b3f8c"><title>2 on 2026-11-21</title></rect>
+  <rect class="c" style="animation-delay:1.370s" x="913.0" y="213.0" width="14" height="14" rx="3.5" fill="#8f6bd1"><title>2 on 2026-11-21</title></rect>
   <rect class="hot" style="animation-delay:0.0s" x="911.5" y="211.5" width="17" height="17" rx="4.5" fill="none" stroke="#fff" stroke-width="1.5" filter="url(#glow)"/>
   <rect class="wave" style="animation-delay:3.00s" x="913.0" y="108" width="14" height="119.0" rx="3.5" fill="#fff" opacity="0"/>
-  <rect class="c" style="animation-delay:1.275s" x="930.5" y="108.0" width="14" height="14" rx="3.5" fill="#c79be6"><title>7 on 2026-11-22</title></rect>
+  <rect class="c" style="animation-delay:1.275s" x="930.5" y="108.0" width="14" height="14" rx="3.5" fill="#ffb3d9"><title>7 on 2026-11-22</title></rect>
   <rect class="hot" style="animation-delay:0.4s" x="929.0" y="106.5" width="17" height="17" rx="4.5" fill="none" stroke="#fff" stroke-width="1.5" filter="url(#glow)"/>
   <rect class="c" style="animation-delay:1.295s" x="930.5" y="125.5" width="14" height="14" rx="3.5" fill="#2a1f4a"><title>0 on 2026-11-23</title></rect>
   <rect class="c" style="animation-delay:1.315s" x="930.5" y="143.0" width="14" height="14" rx="3.5" fill="#2a1f4a"><title>0 on 2026-11-24</title></rect>
@@ -484,7 +484,8 @@
   <rect class="c" style="animation-delay:1.300s" x="948.0" y="108.0" width="14" height="14" rx="3.5" fill="#2a1f4a"><title>0 on 2026-11-29</title></rect>
   <rect class="c" style="animation-delay:1.320s" x="948.0" y="125.5" width="14" height="14" rx="3.5" fill="#2a1f4a"><title>0 on 2026-11-30</title></rect>
   <rect class="c" style="animation-delay:1.340s" x="948.0" y="143.0" width="14" height="14" rx="3.5" fill="#2a1f4a"><title>0 on 2026-12-01</title></rect>
-  <rect class="c" style="animation-delay:1.360s" x="948.0" y="160.5" width="14" height="14" rx="3.5" fill="#2a1f4a"><title>0 on 2026-12-02</title></rect>
+  <rect class="c" style="animation-delay:1.360s" x="948.0" y="160.5" width="14" height="14" rx="3.5" fill="#5b3f8c"><title>1 on 2026-12-02</title></rect>
+  <rect class="hot" style="animation-delay:0.8s" x="946.5" y="159.0" width="17" height="17" rx="4.5" fill="none" stroke="#fff" stroke-width="1.5" filter="url(#glow)"/>
   <rect class="c" style="animation-delay:1.380s" x="948.0" y="178.0" width="14" height="14" rx="3.5" fill="#ffb3d9"><title>8 on 2026-12-03</title></rect>
   <rect class="hot" style="animation-delay:0.8s" x="946.5" y="176.5" width="17" height="17" rx="4.5" fill="none" stroke="#fff" stroke-width="1.5" filter="url(#glow)"/>
   <rect class="wave" style="animation-delay:3.12s" x="948.0" y="108" width="14" height="119.0" rx="3.5" fill="#fff" opacity="0"/>
@@ -499,7 +500,7 @@
     <rect x=".5" y=".5" width="199" height="43" rx="22" fill="#ffb3d9" fill-opacity=".12" stroke="#ffb3d9" stroke-opacity=".45"/>
     <rect width="40" height="44" fill="url(#glint)" opacity=".35" class="sweep" style="animation-delay:0.0s"/>
     <text x="100.0" y="18" text-anchor="middle" class="t" font-size="11" fill="#cfc4f0">Current streak</text>
-    <text x="100.0" y="35" text-anchor="middle" class="t" font-size="14" font-weight="700" fill="#ffb3d9">1 day</text>
+    <text x="100.0" y="35" text-anchor="middle" class="t" font-size="14" font-weight="700" fill="#ffb3d9">2 days</text>
   </svg></g>
   <g class="bob" style="animation-delay:0.5s"><svg x="292.0" y="266" width="200" height="44">
     <rect x=".5" y=".5" width="199" height="43" rx="22" fill="#ffd6a5" fill-opacity=".12" stroke="#ffd6a5" stroke-opacity=".45"/>
@@ -511,7 +512,7 @@
     <rect x=".5" y=".5" width="199" height="43" rx="22" fill="#a0e7ff" fill-opacity=".12" stroke="#a0e7ff" stroke-opacity=".45"/>
     <rect width="40" height="44" fill="url(#glint)" opacity=".35" class="sweep" style="animation-delay:1.4s"/>
     <text x="100.0" y="18" text-anchor="middle" class="t" font-size="11" fill="#cfc4f0">Active days</text>
-    <text x="100.0" y="35" text-anchor="middle" class="t" font-size="14" font-weight="700" fill="#a0e7ff">4</text>
+    <text x="100.0" y="35" text-anchor="middle" class="t" font-size="14" font-weight="700" fill="#a0e7ff">5</text>
   </svg></g>
   <g class="bob" style="animation-delay:1.5s"><svg x="724.0" y="266" width="200" height="44">
     <rect x=".5" y=".5" width="199" height="43" rx="22" fill="#c8b6ff" fill-opacity=".12" stroke="#c8b6ff" stroke-opacity=".45"/>
