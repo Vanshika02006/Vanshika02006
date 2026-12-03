@@ -5,6 +5,7 @@ Writes three SVGs into assets/generated/:
   contributions.svg  last year's contribution grid, streaks and best day
   stats.svg          stars, commits, PRs, issues, repos, followers
   languages.svg      top languages by code size across owned, non-fork repos
+  recent.svg         the public repos most recently pushed to
 
 Standard library only. Needs GITHUB_TOKEN (and optionally GITHUB_USER) in the environment.
 """
@@ -33,6 +34,10 @@ query($login: String!) {
         totalContributions
         weeks { contributionDays { date contributionCount } }
       }
+    }
+    recent: repositories(ownerAffiliations: OWNER, isFork: false, first: 8, privacy: PUBLIC,
+                         orderBy: {field: PUSHED_AT, direction: DESC}) {
+      nodes { name description pushedAt primaryLanguage { name color } }
     }
     repositories(ownerAffiliations: OWNER, isFork: false, first: 100, privacy: PUBLIC) {
       totalCount
@@ -338,10 +343,71 @@ def languages_card(user):
     return frame(W, H, "".join(body), css)
 
 
+def ago(iso):
+    when = datetime.strptime(iso[:10], "%Y-%m-%d").date()
+    days = (date.today() - when).days
+    if days <= 0:
+        return "today"
+    if days == 1:
+        return "yesterday"
+    if days < 30:
+        return f"{days} days ago"
+    if days < 365:
+        m = days // 30
+        return f"{m} month{'s' if m > 1 else ''} ago"
+    y = days // 365
+    return f"{y} year{'s' if y > 1 else ''} ago"
+
+
+def clip(text, n):
+    text = " ".join((text or "").split())
+    return text if len(text) <= n else text[: n - 3].rstrip() + "..."
+
+
+def recent_card(user):
+    profile_repo = USER.lower()
+    repos = [r for r in user["recent"]["nodes"] if r["name"].lower() != profile_repo][:5]
+    W = 1000
+    H = 100 + max(len(repos), 1) * 48 + 14
+    css = """
+      .row { animation: row .8s cubic-bezier(.2,.8,.2,1) backwards; }
+      @keyframes row { from { opacity: 0; transform: translateX(-24px) } }
+      .ping { transform-box: fill-box; transform-origin: center; animation: ping 1.8s ease-out infinite; }
+      @keyframes ping { 0% { transform: scale(1); opacity: .8 } 100% { transform: scale(2.6); opacity: 0 } }
+      .bigsweep { animation: bigsweep 6s ease-in-out infinite; }
+      @keyframes bigsweep { 0% { transform: translateX(-120px) skewX(-20deg) } 40%,100% { transform: translateX(1000px) skewX(-20deg) } }
+"""
+    body = [f'  <g clip-path="url(#frame)"><rect width="70" height="{H}" fill="url(#glint)" opacity=".18" class="bigsweep"/></g>\n',
+            f'  <text x="{W/2}" y="46" text-anchor="middle" class="serif" font-size="26" fill="url(#shine)">Recently Worked On</text>\n',
+            f'  <text x="{W/2}" y="68" text-anchor="middle" class="t" font-size="12.5" fill="#a99dd6">my latest pushes, refreshed every day</text>\n']
+    if not repos:
+        body.append(f'  <text x="{W/2}" y="130" text-anchor="middle" class="t" font-size="14" fill="#cfc4f0">Nothing public yet</text>\n')
+    for i, r in enumerate(repos):
+        y = 92 + i * 48
+        lang = r["primaryLanguage"] or {}
+        col = lang.get("color") or "#c8b6ff"
+        when = ago(r["pushedAt"])
+        fresh = when in ("today", "yesterday") or when.endswith("days ago") and int(when.split()[0]) <= 7
+        dot = (f'<circle cx="60" cy="{y+20}" r="5" fill="#b8f2d0" class="ping"/><circle cx="60" cy="{y+20}" r="5" fill="#b8f2d0"/>'
+               if fresh else f'<circle cx="60" cy="{y+20}" r="5" fill="#c8b6ff"/>')
+        body.append(f'''  <g class="row" style="animation-delay:{0.1 + i*0.15:.2f}s">
+    <rect x="40" y="{y}" width="920" height="40" rx="12" fill="#fff" fill-opacity=".04"/>
+    {dot}
+    <text x="76" y="{y+25}" class="t" font-size="14" font-weight="700" fill="#fff">{escape(clip(r["name"], 30))}</text>
+    <text x="330" y="{y+25}" class="t" font-size="12.5" fill="#e3d6ff">{escape(clip(r["description"], 62))}</text>
+    <circle cx="790" cy="{y+20}" r="5" fill="{col}"/>
+    <text x="801" y="{y+24.5}" class="t" font-size="12" fill="#cfc4f0">{escape(clip(lang.get("name") or "-", 14))}</text>
+    <text x="944" y="{y+24.5}" text-anchor="end" class="t" font-size="12" font-weight="700" fill="{'#b8f2d0' if fresh else '#a99dd6'}">{when}</text>
+  </g>\n''')
+    body += [sparkle(40, 40, "#ffd6e8", 0), sparkle(960, 40, "#a0e7ff", 1.2)]
+    return frame(W, H, "".join(body), css)
+
+
 def main():
     user = fetch()
     os.makedirs(OUT, exist_ok=True)
-    for name, card in (("contributions.svg", contributions_card), ("stats.svg", stats_card), ("languages.svg", languages_card)):
+    for name, card in (("contributions.svg", contributions_card), ("stats.svg", stats_card), ("languages.svg", languages_card),
+                       ("recent.svg", recent_card)):
         with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
             f.write(card(user))
         print("wrote", name)

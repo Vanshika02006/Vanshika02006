@@ -17,22 +17,21 @@
 
 <h2 align="center"><img src="./assets/headings/about.svg" width="100%" alt="About Me"/></h2>
 
-I'm **Vanshika**, a B.Tech CSE student at **SRM Institute of Science and Technology** and **R&D Head at ACM SIGKDD, SRMIST**. I build full-stack products with **MERN**, train **computer-vision** models (YOLO, OpenCV), and experiment with **GenAI, RAG and local LLMs**.
+I'm **Vanshika**, a B.Tech CSE student at **SRM Institute of Science and Technology**. I build full-stack products with **MERN**, train **computer-vision** models (YOLO, OpenCV), and experiment with **GenAI, RAG and local LLMs**.
 
 ```yaml
 name:       Vanshika Munjal
 focus:      Full-Stack Development · AI/ML · Computer Vision · GenAI & RAG
 studying:   B.Tech CSE @ SRM IST, Chennai (2024 – 2028)
-role:       Research & Development Head, ACM SIGKDD SRMIST
-working_on: - AgniShakti: agentic fire-safety system with YOLOv8
+working_on: - AgniShakti: agentic fire-safety system with YOLOv8, becoming a SaaS
             - on-device LLM chatbots with tunable personalities
-            - workshops, bootcamps & hackathons for the chapter
-open_to:    internships & collaborations in full-stack, AI/ML and computer vision
+shipped:    6 projects · 3 live (HisabJi, TraceMe, Study Time Tracker)
+open_to:    collaborations in full-stack, AI/ML and computer vision
 languages:  English · Hindi · Punjabi · German (elementary)
 ```
 
 <div align="center">
-  <img src="./assets/glance.svg" width="100%" alt="At a glance: 42 skills across AI/ML, cloud & tools, web and languages; 25,000+ users, 80% efficiency gain, 50% visibility lift, 100+ downloads, 5+ events, 2 internships"/>
+  <img src="./assets/glance.svg" width="100%" alt="At a glance: 42 skills across AI/ML, cloud & tools, web and languages; 6 projects built, 100+ HisabJi downloads, 3 live apps, TraceMe searches 12 platforms, YOLO fire, smoke and object detection, an on-device chatbot with no external APIs"/>
 </div>
 
 <h2 align="center"><img src="./assets/headings/stack.svg" width="100%" alt="Tech Stack"/></h2>
@@ -68,19 +67,11 @@ languages:  English · Hindi · Punjabi · German (elementary)
 </tr>
 </table>
 
-<h2 align="center"><img src="./assets/headings/experience.svg" width="100%" alt="Experience"/></h2>
+<h2 align="center"><img src="./assets/headings/projects.svg" width="100%" alt="Featured Projects"/></h2>
 
 <div align="center">
-  <img src="./assets/journey.svg" width="100%" alt="Timeline: 2021–23 Modern Delhi Public School, CBSE 10th Board Topper; 2024 started B.Tech CSE at SRM IST; Jun 2025 Full-Stack Intern at SRMIST; Sep 2025 Full-Stack Intern at Keyracer; Oct 2025 Smart Blind Stick; Feb 2026 Emotionally Intelligent Chatbot; now R&D Head at ACM SIGKDD"/>
+  <img src="./assets/project-board.svg" width="100%" alt="Project board: AgniShakti in progress; TraceMe, HisabJi and Study Time Tracker live; Emotionally Intelligent Chatbot built Feb 2026; Smart Blind Stick built Oct 2025"/>
 </div>
-
-| Role | Where | When | What I did |
-|---|---|---|---|
-| 💻 **Full-Stack Developer Intern** | SRMIST | Jun – Nov 2025 | Designed and deployed an academic workflow platform (attendance, achievements, placement data) used by **25,000+** people, with **80%** better workflow efficiency. I owned the frontend, backend, database, deployment and QA. <br/><sub>`React` `Next.js` `Node.js` `Firebase` `Vercel` `Render`</sub> |
-| 🚀 **Full-Stack Developer Intern** | Keyracer | Sep – Nov 2025 | Redesigned the UI/UX and shipped SEO-optimised components, lifting visibility and reliability by **50%**. Fixed a critical rendering bug that broke padding and margins across devices. <br/><sub>`Node.js` `Express` `EJS` `SQL`</sub> |
-| 🔬 **Research & Development Head** | ACM SIGKDD, SRMIST | Ongoing | Lead ML/DL research projects (CNN, OpenCV, YOLO, NLP, GenAI, RAG) and have run **5+** technical events: workshops, bootcamps and hackathons. |
-
-<h2 align="center"><img src="./assets/headings/projects.svg" width="100%" alt="Featured Projects"/></h2>
 
 <table>
 <tr>
@@ -147,26 +138,11 @@ An assistive stick for visually impaired users. **YOLOv11** detects objects in r
 </tr>
 </table>
 
-<h2 align="center"><img src="./assets/headings/certs.svg" width="100%" alt="Certifications & Achievements"/></h2>
+<h2 align="center"><img src="./assets/headings/progress.svg" width="100%" alt="My Progress"/></h2>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/SAP-Generative_AI_Developer-ffb3d9?style=for-the-badge&logo=sap&logoColor=white&labelColor=1a1033"/>
-<img src="https://img.shields.io/badge/OCI-AI_Foundations_Associate-c8b6ff?style=for-the-badge&logo=oracle&logoColor=white&labelColor=1a1033"/>
-<img src="https://img.shields.io/badge/Oracle-AI_Agent_Studio_Foundations-c8b6ff?style=for-the-badge&logo=oracle&logoColor=white&labelColor=1a1033"/>
-<br/>
-<img src="https://img.shields.io/badge/IIT_Roorkee-OOP-a0e7ff?style=for-the-badge&labelColor=1a1033"/>
-<img src="https://img.shields.io/badge/Chennai_Mathematical_Institute-Java-a0e7ff?style=for-the-badge&labelColor=1a1033"/>
-<img src="https://img.shields.io/badge/Swayam_NPTEL-DBMS-a0e7ff?style=for-the-badge&labelColor=1a1033"/>
-<br/>
-<img src="https://img.shields.io/badge/CBSE_10th-Board_Topper-ffd6a5?style=for-the-badge&labelColor=1a1033"/>
-<img src="https://img.shields.io/badge/HackerRank_ReactJS_Contest-Top_10-ffd6a5?style=for-the-badge&labelColor=1a1033"/>
-
-</div>
-
-<h2 align="center"><img src="./assets/headings/activity.svg" width="100%" alt="GitHub Activity"/></h2>
-
-<div align="center">
+<img src="./assets/generated/recent.svg" width="100%" alt="My most recently updated public repositories"/>
 
 <img src="./assets/generated/contributions.svg" width="100%" alt="Contribution grid for the last year, with current streak, longest streak, active days and best day"/>
 
@@ -183,7 +159,7 @@ An assistive stick for visually impaired users. **YOLOv11** detects objects in r
 
 <div align="center">
 
-**Open to internships, research collaborations and hackathon teams.**
+**Open to collaborations and hackathon teams.**
 If you're building something with full-stack, computer vision or GenAI, I'd love to hear about it.
 
 <a href="https://linkedin.com/in/vanshika-munjal-15471b336"><img src="https://img.shields.io/badge/LinkedIn-vanshika--munjal-b89cff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1033"/></a>

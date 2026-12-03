@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="354" viewBox="0 0 1000 354">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#160d30"/><stop offset="60%" stop-color="#2b1650"/><stop offset="100%" stop-color="#4a2263"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffb3d9"/><stop offset="50%" stop-color="#c8b6ff"/><stop offset="100%" stop-color="#a0e7ff"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" x2="1" spreadMethod="repeat">
+      <stop offset="0%" stop-color="#ffd6a5"/><stop offset="30%" stop-color="#ffd6e8"/><stop offset="45%" stop-color="#e3d6ff"/><stop offset="50%" stop-color="#fff"/><stop offset="55%" stop-color="#e3d6ff"/><stop offset="75%" stop-color="#ffd6e8"/><stop offset="100%" stop-color="#ffd6a5"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="3.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0" x2="1">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0"/><stop offset="50%" stop-color="#fff" stop-opacity=".6"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="spark" d="M0 -7 C1 -2 2 -1 7 0 C2 1 1 2 0 7 C-1 2 -2 1 -7 0 C-2 -1 -1 -2 0 -7Z"/>
+
+    <clipPath id="frame"><rect x="3" y="3" width="994" height="348" rx="20"/></clipPath>
+    <style>
+      .t { font-family: 'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif; }
+      .serif { font-family: 'Playfair Display','Palatino Linotype','Book Antiqua',Palatino,Georgia,serif; font-weight: 700; }
+      .sp { transform-box: fill-box; transform-origin: center; animation: sp 2.8s ease-in-out infinite; }
+      @keyframes sp { 0%,100% { transform: scale(.2) rotate(0); opacity: 0 } 50% { transform: scale(1) rotate(90deg); opacity: 1 } }
+      .in { animation: in .9s ease backwards; }
+      @keyframes in { from { opacity: 0; transform: translateY(8px) } }
+      .bob { animation: bob 4s ease-in-out infinite; }
+      @keyframes bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }
+      .sweep { animation: sweep 4.5s ease-in-out infinite; }
+      @keyframes sweep { 0% { transform: translateX(-80px) skewX(-20deg) } 50%,100% { transform: translateX(260px) skewX(-20deg) } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+
+      .row { animation: row .8s cubic-bezier(.2,.8,.2,1) backwards; }
+      @keyframes row { from { opacity: 0; transform: translateX(-24px) } }
+      .ping { transform-box: fill-box; transform-origin: center; animation: ping 1.8s ease-out infinite; }
+      @keyframes ping { 0% { transform: scale(1); opacity: .8 } 100% { transform: scale(2.6); opacity: 0 } }
+      .bigsweep { animation: bigsweep 6s ease-in-out infinite; }
+      @keyframes bigsweep { 0% { transform: translateX(-120px) skewX(-20deg) } 40%,100% { transform: translateX(1000px) skewX(-20deg) } }
+
+    </style>
+  </defs>
+  <g clip-path="url(#frame)"><rect x="3" y="3" width="994" height="348" fill="url(#bg)"/></g>
+  <rect x="3" y="3" width="994" height="348" rx="20" fill="none" stroke="url(#edge)" stroke-width="2.5"/>
+  <g clip-path="url(#frame)"><rect width="70" height="354" fill="url(#glint)" opacity=".18" class="bigsweep"/></g>
+  <text x="500.0" y="46" text-anchor="middle" class="serif" font-size="26" fill="url(#shine)">Recently Worked On</text>
+  <text x="500.0" y="68" text-anchor="middle" class="t" font-size="12.5" fill="#a99dd6">my latest pushes, refreshed every day</text>
+  <g class="row" style="animation-delay:0.10s">
+    <rect x="40" y="92" width="920" height="40" rx="12" fill="#fff" fill-opacity=".04"/>
+    <circle cx="60" cy="112" r="5" fill="#b8f2d0" class="ping"/><circle cx="60" cy="112" r="5" fill="#b8f2d0"/>
+    <text x="76" y="117" class="t" font-size="14" font-weight="700" fill="#fff">clidemy</text>
+    <text x="330" y="117" class="t" font-size="12.5" fill="#e3d6ff"></text>
+    <circle cx="790" cy="112" r="5" fill="#f1e05a"/>
+    <text x="801" y="116.5" class="t" font-size="12" fill="#cfc4f0">JavaScript</text>
+    <text x="944" y="116.5" text-anchor="end" class="t" font-size="12" font-weight="700" fill="#b8f2d0">today</text>
+  </g>
+  <g class="row" style="animation-delay:0.25s">
+    <rect x="40" y="140" width="920" height="40" rx="12" fill="#fff" fill-opacity=".04"/>
+    <circle cx="60" cy="160" r="5" fill="#b8f2d0" class="ping"/><circle cx="60" cy="160" r="5" fill="#b8f2d0"/>
+    <text x="76" y="165" class="t" font-size="14" font-weight="700" fill="#fff">JollyRx-Plant-Vault</text>
+    <text x="330" y="165" class="t" font-size="12.5" fill="#e3d6ff"></text>
+    <circle cx="790" cy="160" r="5" fill="#f1e05a"/>
+    <text x="801" y="164.5" class="t" font-size="12" fill="#cfc4f0">JavaScript</text>
+    <text x="944" y="164.5" text-anchor="end" class="t" font-size="12" font-weight="700" fill="#b8f2d0">today</text>
+  </g>
+  <g class="row" style="animation-delay:0.40s">
+    <rect x="40" y="188" width="920" height="40" rx="12" fill="#fff" fill-opacity=".04"/>
+    <circle cx="60" cy="208" r="5" fill="#b8f2d0" class="ping"/><circle cx="60" cy="208" r="5" fill="#b8f2d0"/>
+    <text x="76" y="213" class="t" font-size="14" font-weight="700" fill="#fff">Compliora</text>
+    <text x="330" y="213" class="t" font-size="12.5" fill="#e3d6ff"></text>
+    <circle cx="790" cy="208" r="5" fill="#e34c26"/>
+    <text x="801" y="212.5" class="t" font-size="12" fill="#cfc4f0">HTML</text>
+    <text x="944" y="212.5" text-anchor="end" class="t" font-size="12" font-weight="700" fill="#b8f2d0">yesterday</text>
+  </g>
+  <g class="row" style="animation-delay:0.55s">
+    <rect x="40" y="236" width="920" height="40" rx="12" fill="#fff" fill-opacity=".04"/>
+    <circle cx="60" cy="256" r="5" fill="#c8b6ff"/>
+    <text x="76" y="261" class="t" font-size="14" font-weight="700" fill="#fff">traceme</text>
+    <text x="330" y="261" class="t" font-size="12.5" fill="#e3d6ff"></text>
+    <circle cx="790" cy="256" r="5" fill="#f1e05a"/>
+    <text x="801" y="260.5" class="t" font-size="12" fill="#cfc4f0">JavaScript</text>
+    <text x="944" y="260.5" text-anchor="end" class="t" font-size="12" font-weight="700" fill="#a99dd6">11 days ago</text>
+  </g>
+  <g class="row" style="animation-delay:0.70s">
+    <rect x="40" y="284" width="920" height="40" rx="12" fill="#fff" fill-opacity=".04"/>
+    <circle cx="60" cy="304" r="5" fill="#c8b6ff"/>
+    <text x="76" y="309" class="t" font-size="14" font-weight="700" fill="#fff">timeplanner</text>
+    <text x="330" y="309" class="t" font-size="12.5" fill="#e3d6ff"></text>
+    <circle cx="790" cy="304" r="5" fill="#f1e05a"/>
+    <text x="801" y="308.5" class="t" font-size="12" fill="#cfc4f0">JavaScript</text>
+    <text x="944" y="308.5" text-anchor="end" class="t" font-size="12" font-weight="700" fill="#a99dd6">12 days ago</text>
+  </g>
+  <g transform="translate(40 40) scale(1.0)"><use href="#spark" class="sp" fill="#ffd6e8" style="animation-delay:0s"/></g>
+  <g transform="translate(960 40) scale(1.0)"><use href="#spark" class="sp" fill="#a0e7ff" style="animation-delay:1.2s"/></g>
+
+</svg>

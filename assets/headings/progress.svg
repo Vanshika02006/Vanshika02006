@@ -19,11 +19,11 @@
       @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
     </style>
   </defs>
-  <text x="450" y="40" text-anchor="middle" class="t in" font-size="30" fill="url(#shine)">Experience</text>
-  <g transform="translate(336 30)"><use href="#spark" class="sp" fill="#ffb3d9"/></g>
-  <g transform="translate(316 18)"><use href="#spark" class="sp b" fill="#a0e7ff" transform="scale(.6)"/></g>
-  <g transform="translate(564 30)"><use href="#spark" class="sp a" fill="#c8b6ff"/></g>
-  <g transform="translate(584 44)"><use href="#spark" class="sp c" fill="#ffd6a5" transform="scale(.6)"/></g>
+  <text x="450" y="40" text-anchor="middle" class="t in" font-size="30" fill="url(#shine)">My Progress</text>
+  <g transform="translate(327 30)"><use href="#spark" class="sp" fill="#ffb3d9"/></g>
+  <g transform="translate(307 18)"><use href="#spark" class="sp b" fill="#a0e7ff" transform="scale(.6)"/></g>
+  <g transform="translate(573 30)"><use href="#spark" class="sp a" fill="#c8b6ff"/></g>
+  <g transform="translate(593 44)"><use href="#spark" class="sp c" fill="#ffd6a5" transform="scale(.6)"/></g>
   <rect x="250" y="56" width="400" height="1.5" fill="url(#line)"/>
   <circle cx="250" cy="56.75" r="5" fill="url(#dot)">
     <animate attributeName="cx" values="270;630;270" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
