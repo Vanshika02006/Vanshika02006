@@ -25,13 +25,13 @@ focus:      Full-Stack Development · AI/ML · Computer Vision · GenAI & RAG
 studying:   B.Tech CSE @ SRM IST, Chennai (2024 – 2028)
 working_on: - AgniShakti: agentic fire-safety system with YOLOv8, becoming a SaaS
             - on-device LLM chatbots with tunable personalities
-shipped:    10 projects · 6 live (CliDemy, JollyRx, Compliora, TraceMe, Time Planner, HisabJi)
+shipped:    11 projects · 7 live (Eva, CliDemy, JollyRx, Compliora, TraceMe, Time Planner, HisabJi)
 open_to:    collaborations in full-stack, AI/ML and computer vision
 languages:  English · Hindi · Punjabi · German (elementary)
 ```
 
 <div align="center">
-  <img src="./assets/glance.svg" width="100%" alt="At a glance: 42 skills across AI/ML, cloud & tools, web and languages; 10 projects built, 100+ HisabJi downloads, 6 live apps, TraceMe searches 12 platforms, YOLO fire, smoke and object detection, an on-device chatbot with no external APIs"/>
+  <img src="./assets/glance.svg" width="100%" alt="At a glance: 42 skills across AI/ML, cloud & tools, web and languages; 11 projects built, 100+ HisabJi downloads, 7 live apps, TraceMe searches 12 platforms, YOLO fire, smoke and object detection, an on-device chatbot with no external APIs"/>
 </div>
 
 <h2 align="center"><img src="./assets/headings/stack.svg" width="100%" alt="Tech Stack"/></h2>
@@ -70,11 +70,21 @@ languages:  English · Hindi · Punjabi · German (elementary)
 <h2 align="center"><img src="./assets/headings/projects.svg" width="100%" alt="Featured Projects"/></h2>
 
 <div align="center">
-  <img src="./assets/project-board.svg" width="100%" alt="Project board, newest first: CliDemy, JollyRx Plant Vault, Compliora, TraceMe and Time Planner live; Deutsch Algorithm in progress; Emotionally Intelligent Chatbot built; AgniShakti in progress; Smart Blind Stick built; HisabJi live"/>
+  <img src="./assets/project-board.svg" width="100%" alt="Project board, newest first: Eva, CliDemy, JollyRx Plant Vault, Compliora, TraceMe and Time Planner live (Eva too); Deutsch Algorithm in progress; Emotionally Intelligent Chatbot built; AgniShakti in progress; Smart Blind Stick built; HisabJi live"/>
 </div>
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+### 🌙 Eva
+<sub><i>Emotionally intelligent AI companion · React · Express · SQLite · Three.js · Dec 2026</i></sub>
+
+A full-stack chat app that reads emotional cues in what you write and adapts how it responds. A local emotion engine and a separate LLM classifier each read the message, and the app combines the two readings into one guess with a confidence score. Eva picks a mode (comfort, listening, problem-solving and more), remembers things only with your consent, screens every message for safety, and shows your emotional patterns over time. It has a 3D orb that changes colour with your mood.
+
+[![Live](https://img.shields.io/badge/Live_demo-1a1033?style=flat-square&logo=googlechrome&logoColor=b8f2d0)](https://vanshika02006.github.io/Eva/) [![Repo](https://img.shields.io/badge/View_repo-1a1033?style=flat-square&logo=github&logoColor=ffb3d9)](https://github.com/Vanshika02006/Eva)
+
+</td>
 <td width="50%" valign="top">
 
 ### 🌍 CliDemy
@@ -85,6 +95,8 @@ A playful multi-page redesign of a climate academy for children aged 3–8 and t
 [![Live](https://img.shields.io/badge/Live_demo-1a1033?style=flat-square&logo=googlechrome&logoColor=b8f2d0)](https://vanshika02006.github.io/clidemy/) [![Repo](https://img.shields.io/badge/View_repo-1a1033?style=flat-square&logo=github&logoColor=ffb3d9)](https://github.com/Vanshika02006/clidemy)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🌿 JollyRx Plant Vault
@@ -95,8 +107,6 @@ A B2B pharma storefront prototype. Sensitive plant details stay inside an intern
 [![Live](https://img.shields.io/badge/Live_demo-1a1033?style=flat-square&logo=googlechrome&logoColor=b8f2d0)](https://demo-60098864948.zohoecommerce.in/collections/nodes) [![Repo](https://img.shields.io/badge/View_repo-1a1033?style=flat-square&logo=github&logoColor=ffb3d9)](https://github.com/Vanshika02006/JollyRx-Plant-Vault)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🛡️ Compliora
@@ -107,6 +117,8 @@ A six-page website for a compliance service for research analysts, built from a 
 [![Live](https://img.shields.io/badge/Live_demo-1a1033?style=flat-square&logo=googlechrome&logoColor=b8f2d0)](https://compliora.netlify.app) [![Repo](https://img.shields.io/badge/View_repo-1a1033?style=flat-square&logo=github&logoColor=ffb3d9)](https://github.com/Vanshika02006/Compliora)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🕵️‍♀️ TraceMe
@@ -117,8 +129,6 @@ From a public username or URL it finds accounts across **12 platforms** (GitHub,
 [![Live](https://img.shields.io/badge/Live_demo-1a1033?style=flat-square&logo=googlechrome&logoColor=b8f2d0)](https://vanshika02006.github.io/traceme/) [![Repo](https://img.shields.io/badge/View_repo-1a1033?style=flat-square&logo=github&logoColor=ffb3d9)](https://github.com/Vanshika02006/traceme)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### ⏳ Time Planner
@@ -129,6 +139,8 @@ A time-management app that runs entirely in the browser. Tap glass bubbles to ti
 [![Live](https://img.shields.io/badge/Live_demo-1a1033?style=flat-square&logo=googlechrome&logoColor=b8f2d0)](https://vanshika02006.github.io/timeplanner/) [![Repo](https://img.shields.io/badge/View_repo-1a1033?style=flat-square&logo=github&logoColor=ffb3d9)](https://github.com/Vanshika02006/timeplanner)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### ⚛️ Deutsch Algorithm
@@ -139,8 +151,6 @@ A project on Deutsch's algorithm, the first quantum algorithm to beat any classi
 [![Repo](https://img.shields.io/badge/View_repo-1a1033?style=flat-square&logo=github&logoColor=ffb3d9)](https://github.com/Vanshika02006/deutsch-algorithm-project)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 💬 Emotionally Intelligent Chatbot
@@ -149,6 +159,8 @@ A project on Deutsch's algorithm, the first quantum algorithm to beat any classi
 A chatbot that runs entirely on your device: no external APIs, and no data leaves the machine. You can tune its **empathy, dominance and tone** in real time, switch between characters, and it remembers past conversations across sessions.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🔥 AgniShakti
@@ -159,8 +171,6 @@ Watches live CCTV feeds for fire and smoke. Its **YOLOv8** models detect both wi
 [![Repo](https://img.shields.io/badge/View_repo-1a1033?style=flat-square&logo=github&logoColor=ffb3d9)](https://github.com/Vanshika02006/Agnisakti)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🦯 Smart Blind Stick
@@ -169,6 +179,8 @@ Watches live CCTV feeds for fire and smoke. Its **YOLOv8** models detect both wi
 An assistive stick for visually impaired users. **YOLOv11** detects objects in real time on IoT hardware and announces them aloud with text-to-speech to help with navigation.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📒 HisabJi
@@ -179,6 +191,7 @@ A ledger for shopkeepers that tracks customer credit, payments, balances and his
 [![Play](https://img.shields.io/badge/Google_Play-1a1033?style=flat-square&logo=googleplay&logoColor=c8b6ff)](https://play.google.com/store/search?q=HisabJi&c=apps)
 
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
