@@ -54,7 +54,7 @@
     <text x="330" y="117" class="t" font-size="12.5" fill="#e3d6ff"></text>
     <circle cx="790" cy="112" r="5" fill="#e34c26"/>
     <text x="801" y="116.5" class="t" font-size="12" fill="#cfc4f0">HTML</text>
-    <text x="944" y="116.5" text-anchor="end" class="t" font-size="12" font-weight="700" fill="#b8f2d0">2 days ago</text>
+    <text x="944" y="116.5" text-anchor="end" class="t" font-size="12" font-weight="700" fill="#b8f2d0">3 days ago</text>
   </g>
   <g class="row" style="animation-delay:0.25s">
     <rect x="40" y="140" width="920" height="40" rx="12" fill="#fff" fill-opacity=".04"/>
@@ -63,7 +63,7 @@
     <text x="330" y="165" class="t" font-size="12.5" fill="#e3d6ff"></text>
     <circle cx="790" cy="160" r="5" fill="#f1e05a"/>
     <text x="801" y="164.5" class="t" font-size="12" fill="#cfc4f0">JavaScript</text>
-    <text x="944" y="164.5" text-anchor="end" class="t" font-size="12" font-weight="700" fill="#b8f2d0">3 days ago</text>
+    <text x="944" y="164.5" text-anchor="end" class="t" font-size="12" font-weight="700" fill="#b8f2d0">4 days ago</text>
   </g>
   <g class="row" style="animation-delay:0.40s">
     <rect x="40" y="188" width="920" height="40" rx="12" fill="#fff" fill-opacity=".04"/>
@@ -72,7 +72,7 @@
     <text x="330" y="213" class="t" font-size="12.5" fill="#e3d6ff"></text>
     <circle cx="790" cy="208" r="5" fill="#f1e05a"/>
     <text x="801" y="212.5" class="t" font-size="12" fill="#cfc4f0">JavaScript</text>
-    <text x="944" y="212.5" text-anchor="end" class="t" font-size="12" font-weight="700" fill="#b8f2d0">4 days ago</text>
+    <text x="944" y="212.5" text-anchor="end" class="t" font-size="12" font-weight="700" fill="#b8f2d0">5 days ago</text>
   </g>
   <g class="row" style="animation-delay:0.55s">
     <rect x="40" y="236" width="920" height="40" rx="12" fill="#fff" fill-opacity=".04"/>
@@ -81,7 +81,7 @@
     <text x="330" y="261" class="t" font-size="12.5" fill="#e3d6ff"></text>
     <circle cx="790" cy="256" r="5" fill="#f1e05a"/>
     <text x="801" y="260.5" class="t" font-size="12" fill="#cfc4f0">JavaScript</text>
-    <text x="944" y="260.5" text-anchor="end" class="t" font-size="12" font-weight="700" fill="#b8f2d0">4 days ago</text>
+    <text x="944" y="260.5" text-anchor="end" class="t" font-size="12" font-weight="700" fill="#b8f2d0">5 days ago</text>
   </g>
   <g class="row" style="animation-delay:0.70s">
     <rect x="40" y="284" width="920" height="40" rx="12" fill="#fff" fill-opacity=".04"/>
@@ -90,7 +90,7 @@
     <text x="330" y="309" class="t" font-size="12.5" fill="#e3d6ff"></text>
     <circle cx="790" cy="304" r="5" fill="#f1e05a"/>
     <text x="801" y="308.5" class="t" font-size="12" fill="#cfc4f0">JavaScript</text>
-    <text x="944" y="308.5" text-anchor="end" class="t" font-size="12" font-weight="700" fill="#a99dd6">15 days ago</text>
+    <text x="944" y="308.5" text-anchor="end" class="t" font-size="12" font-weight="700" fill="#a99dd6">16 days ago</text>
   </g>
   <g transform="translate(40 40) scale(1.0)"><use href="#spark" class="sp" fill="#ffd6e8" style="animation-delay:0s"/></g>
   <g transform="translate(960 40) scale(1.0)"><use href="#spark" class="sp" fill="#a0e7ff" style="animation-delay:1.2s"/></g>
