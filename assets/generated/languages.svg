@@ -47,49 +47,49 @@
   <text x="245.0" y="44" text-anchor="middle" class="serif" font-size="24" fill="url(#shine)">Most Used Languages</text>
   <g class="spin"><circle cx="130" cy="170" r="88" fill="none" stroke="#ffd6e8" stroke-opacity=".35" stroke-dasharray="2 9"/><circle cx="218" cy="170" r="3" fill="#fff1c1" filter="url(#glow)"/></g>
   <g class="breathe"><circle cx="130" cy="170" r="72" fill="none" stroke="#fff" stroke-opacity=".06" stroke-width="22"/>
-    <circle class="arc" style="animation-delay:0.00s" cx="130" cy="170" r="72" fill="none" stroke="#ffb3d9" stroke-width="22" stroke-dasharray="227.27 452.39" stroke-dashoffset="-0.00" transform="rotate(-90 130 170)"><title>JavaScript 50.9%</title></circle>
-    <circle class="arc" style="animation-delay:0.18s" cx="130" cy="170" r="72" fill="none" stroke="#c8b6ff" stroke-width="22" stroke-dasharray="91.64 452.39" stroke-dashoffset="-230.27" transform="rotate(-90 130 170)"><title>CSS 20.9%</title></circle>
-    <circle class="arc" style="animation-delay:0.36s" cx="130" cy="170" r="72" fill="none" stroke="#a0e7ff" stroke-width="22" stroke-dasharray="56.42 452.39" stroke-dashoffset="-324.90" transform="rotate(-90 130 170)"><title>HTML 13.1%</title></circle>
-    <circle class="arc" style="animation-delay:0.54s" cx="130" cy="170" r="72" fill="none" stroke="#ffd6a5" stroke-width="22" stroke-dasharray="53.60 452.39" stroke-dashoffset="-384.32" transform="rotate(-90 130 170)"><title>Jupyter Notebook 12.5%</title></circle>
-    <circle class="arc" style="animation-delay:0.72s" cx="130" cy="170" r="72" fill="none" stroke="#b8f2d0" stroke-width="22" stroke-dasharray="8.21 452.39" stroke-dashoffset="-440.92" transform="rotate(-90 130 170)"><title>TypeScript 2.5%</title></circle>
-    <circle class="arc" style="animation-delay:0.90s" cx="130" cy="170" r="72" fill="none" stroke="#ff9fcf" stroke-width="22" stroke-dasharray="0.50 452.39" stroke-dashoffset="-452.13" transform="rotate(-90 130 170)"><title>Dockerfile 0.1%</title></circle>
+    <circle class="arc" style="animation-delay:0.00s" cx="130" cy="170" r="72" fill="none" stroke="#ffb3d9" stroke-width="22" stroke-dasharray="214.66 452.39" stroke-dashoffset="-0.00" transform="rotate(-90 130 170)"><title>JavaScript 48.1%</title></circle>
+    <circle class="arc" style="animation-delay:0.18s" cx="130" cy="170" r="72" fill="none" stroke="#c8b6ff" stroke-width="22" stroke-dasharray="86.20 452.39" stroke-dashoffset="-217.66" transform="rotate(-90 130 170)"><title>CSS 19.7%</title></circle>
+    <circle class="arc" style="animation-delay:0.36s" cx="130" cy="170" r="72" fill="none" stroke="#a0e7ff" stroke-width="22" stroke-dasharray="78.38 452.39" stroke-dashoffset="-306.86" transform="rotate(-90 130 170)"><title>HTML 18.0%</title></circle>
+    <circle class="arc" style="animation-delay:0.54s" cx="130" cy="170" r="72" fill="none" stroke="#ffd6a5" stroke-width="22" stroke-dasharray="50.34 452.39" stroke-dashoffset="-388.24" transform="rotate(-90 130 170)"><title>Jupyter Notebook 11.8%</title></circle>
+    <circle class="arc" style="animation-delay:0.72s" cx="130" cy="170" r="72" fill="none" stroke="#b8f2d0" stroke-width="22" stroke-dasharray="7.57 452.39" stroke-dashoffset="-441.58" transform="rotate(-90 130 170)"><title>TypeScript 2.3%</title></circle>
+    <circle class="arc" style="animation-delay:0.90s" cx="130" cy="170" r="72" fill="none" stroke="#ff9fcf" stroke-width="22" stroke-dasharray="0.50 452.39" stroke-dashoffset="-452.15" transform="rotate(-90 130 170)"><title>Dockerfile 0.1%</title></circle>
   </g>
-  <text x="130" y="168" text-anchor="middle" class="t" font-size="20" font-weight="700" fill="#fff">51%</text>
+  <text x="130" y="168" text-anchor="middle" class="t" font-size="20" font-weight="700" fill="#fff">48%</text>
   <text x="130" y="186" text-anchor="middle" class="t" font-size="11" fill="#cfc4f0">JavaScript</text>
   <g class="in" style="animation-delay:0.30s">
     <circle cx="262" cy="92" r="6" fill="#ffb3d9"/>
     <text x="276" y="96.5" class="t" font-size="13" fill="#f4eeff">JavaScript</text>
-    <text x="458" y="96.5" text-anchor="end" class="t" font-size="12.5" font-weight="700" fill="#ffb3d9">50.9%</text>
+    <text x="458" y="96.5" text-anchor="end" class="t" font-size="12.5" font-weight="700" fill="#ffb3d9">48.1%</text>
     <rect x="276" y="103" width="182" height="3" rx="1.5" fill="#fff" fill-opacity=".07"/>
-    <rect x="276" y="103" width="92.6" height="3" rx="1.5" fill="#ffb3d9"/>
+    <rect x="276" y="103" width="87.6" height="3" rx="1.5" fill="#ffb3d9"/>
   </g>
   <g class="in" style="animation-delay:0.42s">
     <circle cx="262" cy="124" r="6" fill="#c8b6ff"/>
     <text x="276" y="128.5" class="t" font-size="13" fill="#f4eeff">CSS</text>
-    <text x="458" y="128.5" text-anchor="end" class="t" font-size="12.5" font-weight="700" fill="#c8b6ff">20.9%</text>
+    <text x="458" y="128.5" text-anchor="end" class="t" font-size="12.5" font-weight="700" fill="#c8b6ff">19.7%</text>
     <rect x="276" y="135" width="182" height="3" rx="1.5" fill="#fff" fill-opacity=".07"/>
-    <rect x="276" y="135" width="38.1" height="3" rx="1.5" fill="#c8b6ff"/>
+    <rect x="276" y="135" width="35.9" height="3" rx="1.5" fill="#c8b6ff"/>
   </g>
   <g class="in" style="animation-delay:0.54s">
     <circle cx="262" cy="156" r="6" fill="#a0e7ff"/>
     <text x="276" y="160.5" class="t" font-size="13" fill="#f4eeff">HTML</text>
-    <text x="458" y="160.5" text-anchor="end" class="t" font-size="12.5" font-weight="700" fill="#a0e7ff">13.1%</text>
+    <text x="458" y="160.5" text-anchor="end" class="t" font-size="12.5" font-weight="700" fill="#a0e7ff">18.0%</text>
     <rect x="276" y="167" width="182" height="3" rx="1.5" fill="#fff" fill-opacity=".07"/>
-    <rect x="276" y="167" width="23.9" height="3" rx="1.5" fill="#a0e7ff"/>
+    <rect x="276" y="167" width="32.7" height="3" rx="1.5" fill="#a0e7ff"/>
   </g>
   <g class="in" style="animation-delay:0.66s">
     <circle cx="262" cy="188" r="6" fill="#ffd6a5"/>
     <text x="276" y="192.5" class="t" font-size="13" fill="#f4eeff">Jupyter Notebook</text>
-    <text x="458" y="192.5" text-anchor="end" class="t" font-size="12.5" font-weight="700" fill="#ffd6a5">12.5%</text>
+    <text x="458" y="192.5" text-anchor="end" class="t" font-size="12.5" font-weight="700" fill="#ffd6a5">11.8%</text>
     <rect x="276" y="199" width="182" height="3" rx="1.5" fill="#fff" fill-opacity=".07"/>
-    <rect x="276" y="199" width="22.8" height="3" rx="1.5" fill="#ffd6a5"/>
+    <rect x="276" y="199" width="21.5" height="3" rx="1.5" fill="#ffd6a5"/>
   </g>
   <g class="in" style="animation-delay:0.78s">
     <circle cx="262" cy="220" r="6" fill="#b8f2d0"/>
     <text x="276" y="224.5" class="t" font-size="13" fill="#f4eeff">TypeScript</text>
-    <text x="458" y="224.5" text-anchor="end" class="t" font-size="12.5" font-weight="700" fill="#b8f2d0">2.5%</text>
+    <text x="458" y="224.5" text-anchor="end" class="t" font-size="12.5" font-weight="700" fill="#b8f2d0">2.3%</text>
     <rect x="276" y="231" width="182" height="3" rx="1.5" fill="#fff" fill-opacity=".07"/>
-    <rect x="276" y="231" width="4.5" height="3" rx="1.5" fill="#b8f2d0"/>
+    <rect x="276" y="231" width="4.3" height="3" rx="1.5" fill="#b8f2d0"/>
   </g>
   <g class="in" style="animation-delay:0.90s">
     <circle cx="262" cy="252" r="6" fill="#ff9fcf"/>
